@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ulasan &amp; Rating - Admin Portal DESTINASI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="admin-layout">
+    <aside class="admin-sidebar">
+      <div>
+        <a href="index.html" class="sidebar-brand">
+          <img src="assets/logo.png" alt="Logo DESTINASI" class="brand-badge-logo">
+          <div class="brand-text-block">
+            <span class="brand-title" style="letter-spacing: 0.8px;">DESTINASI</span>
+            <span class="brand-subtext" style="font-size: 11px; color: #718e87; display: block; font-weight: 500;">Admin Portal</span>
+          </div>
+        </a>
+
+        <nav class="sidebar-nav">
+          <a href="index.html" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="7" height="7"></rect>
+              <rect x="14" y="3" width="7" height="7"></rect>
+              <rect x="14" y="14" width="7" height="7"></rect>
+              <rect x="3" y="14" width="7" height="7"></rect>
+            </svg>
+            <span>Dashboard</span>
+          </a>
+
+          <a href="destinasi.html" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m8 3 4 8 5-5 5 15H2L8 3z"></path>
+            </svg>
+            <span>Destinasi</span>
+          </a>
+
+          <a href="index.html#pesanan" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="6" width="18" height="12" rx="2"></rect>
+              <line x1="8" y1="12" x2="16" y2="12"></line>
+            </svg>
+            <span>Kuota &amp; Tiket</span>
+          </a>
+
+          <a href="pesanan.html" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="16" y1="13" x2="8" y2="13"></line>
+              <line x1="16" y1="17" x2="8" y2="17"></line>
+            </svg>
+            <span>Transaksi</span>
+          </a>
+
+          <a href="verifikasi.html" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 7V5a2 2 0 0 1 2-2h2"></path>
+              <path d="M17 3h2a2 2 0 0 1 2 2v2"></path>
+              <path d="M21 17v2a2 2 0 0 1-2 2h-2"></path>
+              <path d="M7 21H5a2 2 0 0 1-2-2v-2"></path>
+              <line x1="7" y1="12" x2="17" y2="12"></line>
+            </svg>
+            <span>Verifikasi Tiket</span>
+          </a>
+
+          <a href="ulasan.html" class="nav-item active">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+              <polygon points="12 7 13.5 10 17 10.5 14.5 13 15 16.5 12 15 9 16.5 9.5 13 7 10.5 10.5 10 12 7" fill="currentColor"></polygon>
+            </svg>
+            <span>Ulasan &amp; Rating</span>
+          </a>
+
+          <a href="wisatawan.html" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+              <circle cx="9" cy="7" r="4"></circle>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+            </svg>
+            <span>Wisatawan</span>
+          </a>
+
+          <a href="laporan.html" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="20" x2="18" y2="10"></line>
+              <line x1="12" y1="20" x2="12" y2="4"></line>
+              <line x1="6" y1="20" x2="6" y2="14"></line>
+            </svg>
+            <span>Laporan</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="sidebar-footer">
+        <div class="sidebar-user-profile">
+          <div class="avatar-circle-sm" style="background-color: #d8ece5; color: #0c514a;">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+          </div>
+          <div class="user-meta-info">
+            <span class="user-name-truncated">Admin</span>
+            <span class="user-email-text">Gate Wonokitri</span>
+          </div>
+          <button type="button" id="btnAdminLogout" class="btn-logout" title="Keluar / Logout">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path>
+              <polyline points="16 17 21 12 16 7"></polyline>
+              <line x1="21" y1="12" x2="9" y2="12"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <main class="admin-main">
+      <header class="admin-topbar">
+        <div class="topbar-breadcrumb">
+          <span class="crumb-parent">Destinasi Malang</span>
+          <span class="breadcrumb-sep">/</span>
+          <span class="breadcrumb-active">Ulasan &amp; Rating</span>
+        </div>
+        <div class="topbar-right-group">
+          <div class="topbar-live-data">
+            <span class="live-dot-green"></span>
+            <span>Live Data</span>
+          </div>
+          <span class="banner-bullet">&bull;</span>
+          <span class="topbar-date-display" id="adminDateDisplay">Kamis, 24 Okt 2024</span>
+        </div>
+      </header>
+
+      <div class="admin-content">
+        <div class="page-title-action-row">
+          <div>
+            <h1 class="page-main-heading">Ulasan &amp; Rating</h1>
+            <p class="page-main-subheading">Moderasi feedback pengunjung dan evaluasi kepuasan destinasi.</p>
+          </div>
+          <div class="header-actions-flex">
+            <button type="button" id="btnExportReviews" class="btn-outline-action">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Ekspor CSV</span>
+            </button>
+            <button type="button" id="btnMarkAllRead" class="btn-outline-action">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Tandai Semua Terbaca</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="review-kpi-row">
+          <div class="review-kpi-col">
+            <span class="review-kpi-label">Rata-rata Rating</span>
+            <div class="review-kpi-val-group">
+              <span class="review-kpi-val">4.8</span>
+              <span class="review-kpi-denom">/ 5.0</span>
+              <span class="review-badge-gain">+0.2 bln ini</span>
+            </div>
+          </div>
+          <div class="review-kpi-col">
+            <span class="review-kpi-label">Total Ulasan</span>
+            <div class="review-kpi-val-group">
+              <span class="review-kpi-val">2.418</span>
+              <span class="review-badge-gain">+12.4%</span>
+            </div>
+          </div>
+          <div class="review-kpi-col">
+            <span class="review-kpi-label">Sentimen Positif</span>
+            <div class="review-kpi-val-group">
+              <span class="review-kpi-val">94.2%</span>
+              <span class="review-kpi-denom">Bintang 4-5</span>
+            </div>
+          </div>
+          <div class="review-kpi-col">
+            <span class="review-kpi-label">Perlu Respon</span>
+            <div class="review-kpi-val-group">
+              <span class="review-kpi-val text-red" id="kpiNeedResponse">5</span>
+              <span class="review-kpi-denom text-red">SLA &lt;24 jam</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-filter-toolbar">
+          <div class="review-tab-list">
+            <button type="button" class="review-tab-btn active" data-tab="all">
+              Semua <span class="tab-count-sub">2.418</span>
+            </button>
+            <button type="button" class="review-tab-btn" data-tab="unreplied">
+              Belum Dibalas <span class="tab-pill-red" id="tabUnrepliedCount">5</span>
+            </button>
+            <button type="button" class="review-tab-btn" data-tab="rating13">
+              Rating 1&ndash;3 <span class="tab-count-sub">32</span>
+            </button>
+            <button type="button" class="review-tab-btn" data-tab="reported">
+              Dilaporkan <span class="tab-count-sub">2</span>
+            </button>
+          </div>
+
+          <div class="review-controls-group">
+            <select id="reviewDestFilter" class="select-filter-control" style="width: 170px;">
+              <option value="all">Semua Destinasi</option>
+              <option value="bromo">Jeep Bromo Sunrise</option>
+              <option value="jatim">Jatim Park 3 (Dino Park)</option>
+              <option value="apel">Wisata Petik Apel Kusuma</option>
+              <option value="museum">Museum Angkut Batu</option>
+            </select>
+
+            <div class="search-input-wrap">
+              <svg class="search-icon-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#718e87" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <input type="text" id="reviewSearchInput" class="search-control-input" placeholder="Cari ulasan / wisatawan..." style="width: 240px;">
+            </div>
+          </div>
+        </div>
+
+        <div class="reviews-feed-container" id="reviewsFeed">
+          <div class="review-feed-card" data-status="unreplied" data-rating="5" data-dest="bromo" data-name="Danang Pratama" data-id="#MLG-2410-8821">
+            <div class="review-card-header">
+              <div class="review-header-left">
+                <span class="reviewer-name-bold">Danang Pratama</span>
+                <span class="dot-separator">&bull;</span>
+                <span class="review-dest-title">Jeep Bromo Sunrise</span>
+                <span class="dot-separator">&bull;</span>
+                <span class="review-date-text">24 Okt 2024, 08:14</span>
+              </div>
+              <div class="review-header-right">
+                <span class="review-stars-green">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="badge-review-status status-red">Belum Dibalas</span>
+              </div>
+            </div>
+
+            <p class="review-body-text">Pemandangan Bromo sangat luar biasa, driver jeep ramah dan tepat waktu saat penjemputan. Pemesanan e-tiket lewat platform ini sangat praktis tanpa perlu antre tukar gelang lagi di gerbang Wonokitri. Saran: pertahankan koordinasi petugasnya!</p>
+
+            <div class="review-reply-container"></div>
+
+            <div class="review-card-footer">
+              <div class="review-footer-left">
+                <span class="review-meta-text">14 terbantu</span>
+                <span class="dot-separator">&bull;</span>
+                <span class="review-id-text">ID: #MLG-2410-8821</span>
+              </div>
+              <div class="review-footer-right">
+                <button type="button" class="btn-review-link btn-hide-review">Sembunyikan</button>
+                <button type="button" class="btn-review-action-green btn-reply-review" data-id="#MLG-2410-8821" data-name="Danang Pratama">Balas Ulasan</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-feed-card" data-status="replied" data-rating="5" data-dest="jatim" data-name="Siti Rahmawati" data-id="#JP3-2410-5509">
+            <div class="review-card-header">
+              <div class="review-header-left">
+                <span class="reviewer-name-bold">Siti Rahmawati</span>
+                <span class="dot-separator">&bull;</span>
+                <span class="review-dest-title">Jatim Park 3 (Dino Park)</span>
+                <span class="dot-separator">&bull;</span>
+                <span class="review-date-text">23 Okt 2024, 16:40</span>
+              </div>
+              <div class="review-header-right">
+                <span class="review-stars-green">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="badge-review-status status-green">Dibalas</span>
+              </div>
+            </div>
+
+            <p class="review-body-text">Anak-anak sangat senang di Dino Park. Tempat bersih, ramah stroller, dan fasilitas toilet serta nursery room sangat terawat. Sangat rekomen untuk liburan keluarga di Kota Batu.</p>
+
+            <div class="review-reply-container">
+              <div class="review-reply-box">
+                <div class="reply-box-header">
+                  <div>
+                    <span class="reply-author-bold">Tanggapan Pengelola Destinasi</span>
+                    <span class="dot-separator">&bull;</span>
+                    <span class="reply-date-text">23 Okt 2024</span>
+                  </div>
+                  <button type="button" class="btn-edit-reply">Edit</button>
+                </div>
+                <p class="reply-body-text">&ldquo;Terima kasih Ibu Siti atas ulasan dan kunjungannya! Kami selalu berupaya menjaga kebersihan serta fasilitas ramah keluarga agar pengalaman berwisata di Batu senantiasa menyenangkan.&rdquo;</p>
+              </div>
+            </div>
+
+            <div class="review-card-footer">
+              <div class="review-footer-left">
+                <span class="review-id-text">ID: #JP3-2410-5509</span>
+              </div>
+              <div class="review-footer-right">
+                <button type="button" class="btn-review-link btn-more-options">Opsi</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-feed-card" data-status="unreplied" data-rating="3" data-dest="apel" data-name="Hendra Kusuma" data-id="#APK-2410-1284">
+            <div class="review-card-header">
+              <div class="review-header-left">
+                <span class="reviewer-name-bold">Hendra Kusuma</span>
+                <span class="dot-separator">&bull;</span>
+                <span class="review-dest-title">Wisata Petik Apel Kusuma</span>
+                <span class="dot-separator">&bull;</span>
+                <span class="review-date-text">22 Okt 2024, 14:10</span>
+              </div>
+              <div class="review-header-right">
+                <span class="review-stars-green">&#9733;&#9733;&#9733;</span><span class="review-stars-gray">&#9733;&#9733;</span>
+                <span class="badge-review-status status-red">Prioritas Respon</span>
+              </div>
+            </div>
+
+            <p class="review-body-text">Apelnya manis dan segar, edukasi dari pemandu kebun juga oke. Tapi saat akhir pekan area parkir bus dan mobil pribadi cukup padat sampai meluber ke jalan raya. Mohon ditambah petugas pengatur lalu lintas di gerbang masuk.</p>
+
+            <div class="review-reply-container"></div>
+
+            <div class="review-card-footer">
+              <div class="review-footer-left">
+                <span class="review-tag-badge">Masukan Fasilitas</span>
+                <span class="dot-separator">&bull;</span>
+                <span class="review-id-text">ID: #APK-2410-1284</span>
+              </div>
+              <div class="review-footer-right">
+                <button type="button" class="btn-review-link btn-mark-resolved">Tandai Selesai</button>
+                <button type="button" class="btn-review-action-green btn-reply-review" data-id="#APK-2410-1284" data-name="Hendra Kusuma">Balas Tanggapan</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-feed-card" data-status="unreplied" data-rating="5" data-dest="museum" data-name="Jessica Handayani" data-id="#MSA-2410-0932">
+            <div class="review-card-header">
+              <div class="review-header-left">
+                <span class="reviewer-name-bold">Jessica Handayani</span>
+                <span class="dot-separator">&bull;</span>
+                <span class="review-dest-title">Museum Angkut Batu</span>
+                <span class="dot-separator">&bull;</span>
+                <span class="review-date-text">21 Okt 2024, 11:25</span>
+              </div>
+              <div class="review-header-right">
+                <span class="review-stars-green">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="badge-review-status status-red">Belum Dibalas</span>
+              </div>
+            </div>
+
+            <p class="review-body-text">Koleksi mobil klasiknya keren banget, spot foto banyak dan tematik. Scan tiket masuk di pintu utama sat set hanya 3 detik per orang. Sangat profesional!</p>
+
+            <div class="review-reply-container"></div>
+
+            <div class="review-card-footer">
+              <div class="review-footer-left">
+                <span class="review-meta-text">8 terbantu</span>
+                <span class="dot-separator">&bull;</span>
+                <span class="review-id-text">ID: #MSA-2410-0932</span>
+              </div>
+              <div class="review-footer-right">
+                <button type="button" class="btn-review-link btn-hide-review">Sembunyikan</button>
+                <button type="button" class="btn-review-action-green btn-reply-review" data-id="#MSA-2410-0932" data-name="Jessica Handayani">Balas Ulasan</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="table-pagination-footer" style="margin-top: 18px; border-radius: 12px; border: 1px solid #eef2f0;">
+          <span class="pagination-info-text">Menampilkan 1 - 4 dari 2.418 ulasan</span>
+          <div class="pagination-controls">
+            <button type="button" class="btn-page-arrow" disabled>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"></polyline></svg>
+            </button>
+            <button type="button" class="btn-page-num active">1</button>
+            <button type="button" class="btn-page-num">2</button>
+            <button type="button" class="btn-page-num">3</button>
+            <span class="pagination-ellipsis">&hellip;</span>
+            <button type="button" class="btn-page-num">120</button>
+            <button type="button" class="btn-page-arrow">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <div id="replyReviewModal" class="modal-admin-backdrop">
+    <div class="modal-reply-dialog">
+      <div class="modal-reply-header">
+        <div class="modal-reply-title-wrap">
+          <h3 class="modal-reply-title">Balas Tanggapan Ulasan</h3>
+          <p class="modal-reply-subtitle">Tanggapan Anda akan ditampilkan secara publik di ulasan wisatawan</p>
+        </div>
+        <button type="button" id="btnCloseReplyModal" class="btn-close-modal" title="Tutup">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+
+      <div class="review-quote-card">
+        <div class="review-quote-top">
+          <div class="review-quote-author">
+            <span id="modalReviewName">Danang Pratama</span>
+            <span style="color: #718e87;">&bull;</span>
+            <span class="star-rating-val">&#9733; <span id="modalReviewRating">5.0</span></span>
+          </div>
+          <span class="quote-dest-tag" id="modalReviewDest">Jeep Bromo Sunrise</span>
+        </div>
+        <p class="review-quote-body" id="modalReviewText">
+          &ldquo;Pemandangan Bromo sangat luar biasa, driver jeep ramah dan tepat waktu saat penjemputan. Pemesanan e-tiket lewat platform ini sangat praktis tanpa perlu antre tukar gelang lagi di gerbang Wonokitri. Saran: pertahankan koordinasi petugasnya!&rdquo;
+        </p>
+      </div>
+
+      <form id="replyReviewForm" class="reply-form-section">
+        <div class="reply-input-header-row">
+          <span class="reply-input-label">Tanggapan Resmi</span>
+          <span class="reply-char-counter" id="replyCharCounter">211 / 500 karakter</span>
+        </div>
+
+        <div class="template-chips-container">
+          <span class="template-label-text">Template:</span>
+          <button type="button" class="template-chip-pill active" data-template="thanks">Ucapan Terima Kasih</button>
+          <button type="button" class="template-chip-pill" data-template="apology">Permohonan Maaf Fasilitas</button>
+          <button type="button" class="template-chip-pill" data-template="action">Konfirmasi Penanganan</button>
+        </div>
+
+        <div>
+          <textarea id="replyTextInput" class="reply-textarea-styled" maxlength="500" placeholder="Tuliskan tanggapan resmi pengelola..." required>Halo Kak Danang, terima kasih banyak atas ulasan bintang 5 dan apresiasinya terhadap layanan Jeep Bromo Sunrise kami. Kami sangat senang pengalaman liburan Anda berkesan dan proses verifikasi tiket berjalan lancar. Sampai jumpa kembali di destinasi Malang Raya!</textarea>
+        </div>
+
+        <label class="reply-checkbox-wrap">
+          <input type="checkbox" id="checkSendEmail" checked style="accent-color: #0c7569; width: 16px; height: 16px; margin-top: 2px;">
+          <div class="reply-checkbox-text">
+            <span class="checkbox-main-title">Kirim salinan tanggapan langsung ke email wisatawan</span>
+            <span class="checkbox-sub-hint" id="emailNotifTarget">Notifikasi otomatis ke danang.pratama***@gmail.com</span>
+          </div>
+        </label>
+
+        <div class="reply-modal-actions">
+          <button type="button" id="btnCancelReply" class="btn-cancel-reply-outline">Batal</button>
+          <button type="submit" class="btn-submit-reply-dark">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="22" y1="2" x2="11" y2="13"></line>
+              <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+            </svg>
+            <span>Kirim Balasan</span>
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

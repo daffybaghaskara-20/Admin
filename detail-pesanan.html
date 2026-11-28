@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detail Pesanan #MLG-2410-5509 - Admin Portal DESTINASI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="admin-layout">
+    <aside class="admin-sidebar">
+      <div>
+        <a href="index.html" class="sidebar-brand">
+          <img src="assets/logo.png" alt="Logo DESTINASI" class="brand-badge-logo">
+          <div class="brand-text-block">
+            <span class="brand-title" style="letter-spacing: 0.8px;">DESTINASI</span>
+            <span class="brand-subtext" style="font-size: 11px; color: #718e87; display: block; font-weight: 500;">Admin Portal</span>
+          </div>
+        </a>
+
+        <nav class="sidebar-nav">
+          <a href="index.html" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="7" height="7"></rect>
+              <rect x="14" y="3" width="7" height="7"></rect>
+              <rect x="14" y="14" width="7" height="7"></rect>
+              <rect x="3" y="14" width="7" height="7"></rect>
+            </svg>
+            <span>Dashboard</span>
+          </a>
+
+          <a href="destinasi.html" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m8 3 4 8 5-5 5 15H2L8 3z"></path>
+            </svg>
+            <span>Destinasi</span>
+          </a>
+
+          <a href="index.html#pesanan" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="6" width="18" height="12" rx="2"></rect>
+              <line x1="8" y1="12" x2="16" y2="12"></line>
+            </svg>
+            <span>Kuota &amp; Tiket</span>
+          </a>
+
+          <a href="pesanan.html" class="nav-item active">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="16" y1="13" x2="8" y2="13"></line>
+              <line x1="16" y1="17" x2="8" y2="17"></line>
+            </svg>
+            <span>Transaksi</span>
+          </a>
+
+          <a href="verifikasi.html" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 7V5a2 2 0 0 1 2-2h2"></path>
+              <path d="M17 3h2a2 2 0 0 1 2 2v2"></path>
+              <path d="M21 17v2a2 2 0 0 1-2 2h-2"></path>
+              <path d="M7 21H5a2 2 0 0 1-2-2v-2"></path>
+              <line x1="7" y1="12" x2="17" y2="12"></line>
+            </svg>
+            <span>Verifikasi Tiket</span>
+          </a>
+
+          <a href="wisatawan.html" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+              <circle cx="9" cy="7" r="4"></circle>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+            </svg>
+            <span>Wisatawan</span>
+          </a>
+
+          <a href="laporan.html" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="20" x2="18" y2="10"></line>
+              <line x1="12" y1="20" x2="12" y2="4"></line>
+              <line x1="6" y1="20" x2="6" y2="14"></line>
+            </svg>
+            <span>Laporan</span>
+          </a>
+
+          <a href="ulasan.html" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+              <polygon points="12 7 13.5 10 17 10.5 14.5 13 15 16.5 12 15 9 16.5 9.5 13 7 10.5 10.5 10 12 7" fill="currentColor"></polygon>
+            </svg>
+            <span>Ulasan &amp; Rating</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="sidebar-footer">
+        <div class="sidebar-user-profile" style="justify-content: space-between; width: 100%;">
+          <div style="display: flex; align-items: center; gap: 8px;">
+            <span style="display: inline-block; width: 8px; height: 8px; border-radius: 50%; background-color: #10b981;"></span>
+            <span style="font-size: 13px; font-weight: 600; color: #183d38;">Gate Wonokitri</span>
+          </div>
+          <span style="font-size: 12px; color: #718e87; font-weight: 500;">Pos 01</span>
+        </div>
+      </div>
+    </aside>
+
+    <main class="admin-main">
+      <header class="admin-topbar">
+        <div class="topbar-breadcrumb">
+          <span class="crumb-parent">Portal Admin</span>
+          <span class="breadcrumb-sep">&rsaquo;</span>
+          <span class="breadcrumb-active">Gate Wonokitri</span>
+        </div>
+        <div class="topbar-right-group">
+          <div class="topbar-live-data">
+            <span class="live-dot-green"></span>
+            <span>Petugas Pintu Wonokitri</span>
+          </div>
+          <div class="avatar-circle-sm" style="background-color: #f0f7f4; color: #0c514a; border: 1px solid #d2e4dd;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+          </div>
+        </div>
+      </header>
+
+      <div class="admin-content">
+        <div class="back-nav-bar" style="margin-bottom: 20px;">
+          <div style="display: flex; align-items: center; gap: 8px;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#718e87" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="16" y1="13" x2="8" y2="13"></line>
+              <line x1="16" y1="17" x2="8" y2="17"></line>
+            </svg>
+            <span style="font-size: 13.5px; color: #718e87; font-weight: 500;">Transaksi</span>
+            <span style="font-size: 13.5px; color: #718e87;">&rsaquo;</span>
+            <span style="font-size: 13.5px; color: #183d38; font-weight: 700;">Pesanan #MLG-2410-5509</span>
+          </div>
+          <a href="pesanan.html" class="back-nav-link" style="font-size: 13px;">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="19" y1="12" x2="5" y2="12"></line>
+              <polyline points="12 19 5 12 12 5"></polyline>
+            </svg>
+            <span>Kembali ke Daftar Transaksi</span>
+          </a>
+        </div>
+
+        <div class="order-detail-header-card">
+          <div class="order-detail-header-left">
+            <div class="order-detail-title-row">
+              <h1 class="order-detail-main-title">Pesanan #MLG-2410-5509</h1>
+              <span class="badge-status-lunas-pill">
+                <span style="display: inline-block; width: 6px; height: 6px; border-radius: 50%; background-color: #16a34a;"></span>
+                <span>Lunas</span>
+              </span>
+            </div>
+            <p class="order-published-time">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+              <span>Diterbitkan 23 Oktober 2024, 16:42 WIB via Gate Wonokitri</span>
+            </p>
+          </div>
+
+          <div class="order-header-actions">
+            <button type="button" class="btn-print-invoice" id="btnPrintInvoice">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 6 2 18 2 18 9"></polyline>
+                <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+                <rect x="6" y="14" width="12" height="8"></rect>
+              </svg>
+              <span>Cetak Invoice</span>
+            </button>
+            <button type="button" class="btn-send-eticket" id="btnSendEticket">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+              <span>Kirim E-Tiket</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="order-content-grid">
+          <div class="order-content-left">
+            <div class="order-dest-schedule-card">
+              <div class="order-dest-left-block">
+                <div class="dest-icon-box">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="3"></circle>
+                    <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+                  </svg>
+                </div>
+                <div class="dest-text-content">
+                  <div class="dest-tag-row">
+                    <span class="dest-tag-label">DESTINASI</span>
+                    <span class="dest-cat-pill">Wisata Edukasi</span>
+                  </div>
+                  <h2 class="dest-name-heading">Predator Fun-Park 4</h2>
+                  <p class="dest-address-text">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                      <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                    <span>Jl. Ir. Soekarno No.144, Beji, Junrejo, Kota Batu, Jawa Timur</span>
+                  </p>
+                </div>
+              </div>
+
+              <div class="order-schedule-right-block">
+                <div class="schedule-item">
+                  <span class="schedule-label">Jadwal Kunjungan</span>
+                  <span class="schedule-value">Jumat, 25 Okt 2024</span>
+                </div>
+                <div class="schedule-item">
+                  <span class="schedule-label">Jam Operasional</span>
+                  <span class="schedule-value">10:00 - 18:00 WIB</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="order-customer-card">
+              <div class="refund-card-top" style="margin-bottom: 16px;">
+                <div style="display: flex; align-items: center; gap: 8px;">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#183d38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="12" cy="7" r="4"></circle>
+                  </svg>
+                  <span class="refund-card-title">Data Pemesan</span>
+                </div>
+                <span class="badge-verified-blue">Terverifikasi</span>
+              </div>
+
+              <div class="customer-grid-two">
+                <div class="customer-field-item">
+                  <span class="cust-field-label">Nama Lengkap</span>
+                  <span class="cust-field-val">Siti Rahmawati</span>
+                </div>
+                <div class="customer-field-item">
+                  <span class="cust-field-label">Alamat Email</span>
+                  <div class="cust-field-val">
+                    <span id="txtEmailVal">siti.rahma@outlook.com</span>
+                    <button type="button" class="btn-copy-email" id="btnCopyEmail" title="Salin Email">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+                <div class="customer-field-item">
+                  <span class="cust-field-label">Nomor Telepon</span>
+                  <span class="cust-field-val">+62 813-8872-1102</span>
+                </div>
+                <div class="customer-field-item">
+                  <span class="cust-field-label">Kota Domisili</span>
+                  <span class="cust-field-val">Jakarta Selatan, DKI Jakarta</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="manifest-card">
+              <div class="refund-card-top" style="margin-bottom: 16px;">
+                <div style="display: flex; align-items: center; gap: 8px;">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#183d38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="9" cy="7" r="4"></circle>
+                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                    <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                  </svg>
+                  <span class="refund-card-title">Manifest Pengunjung</span>
+                </div>
+                <span style="font-size: 13px; color: #718e87; font-weight: 600;">3 Orang (Pax)</span>
+              </div>
+
+              <div class="manifest-list">
+                <div class="manifest-row-item">
+                  <div class="manifest-left-user">
+                    <span class="manifest-num-circle">1</span>
+                    <div class="manifest-info-block">
+                      <div class="manifest-name-row">
+                        <span class="manifest-name-bold">Siti Rahmawati</span>
+                        <span class="badge-leader-tag">Ketua Rombongan</span>
+                      </div>
+                      <span class="manifest-nik-sub">NIK: 3174092819200001</span>
+                    </div>
+                  </div>
+                  <div class="manifest-right-status">
+                    <span class="badge-visitor-type">Dewasa</span>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <polyline points="9 12 11 14 15 10"></polyline>
+                    </svg>
+                  </div>
+                </div>
+
+                <div class="manifest-row-item">
+                  <div class="manifest-left-user">
+                    <span class="manifest-num-circle">2</span>
+                    <div class="manifest-info-block">
+                      <div class="manifest-name-row">
+                        <span class="manifest-name-bold">Budi Santoso</span>
+                      </div>
+                      <span class="manifest-nik-sub">NIK: 3174092819200002</span>
+                    </div>
+                  </div>
+                  <div class="manifest-right-status">
+                    <span class="badge-visitor-type">Dewasa</span>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <polyline points="9 12 11 14 15 10"></polyline>
+                    </svg>
+                  </div>
+                </div>
+
+                <div class="manifest-row-item">
+                  <div class="manifest-left-user">
+                    <span class="manifest-num-circle">3</span>
+                    <div class="manifest-info-block">
+                      <div class="manifest-name-row">
+                        <span class="manifest-name-bold">Sarah Santoso</span>
+                      </div>
+                      <span class="manifest-nik-sub">Kartu Identitas Anak / KK</span>
+                    </div>
+                  </div>
+                  <div class="manifest-right-status">
+                    <span class="badge-visitor-type">Anak-anak</span>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <polyline points="9 12 11 14 15 10"></polyline>
+                    </svg>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="order-content-right">
+            <div class="eticket-pass-card">
+              <div class="eticket-header-center">
+                <span class="eticket-top-tag">E-TIKET MASUK</span>
+                <h3 class="eticket-gate-name">Gate Masuk Utama JP3</h3>
+              </div>
+
+              <div class="qr-display-box" id="qrDisplayBox" title="Klik untuk validasi Check-In cepat">
+                <div class="qr-code-svg-wrap">
+                  <svg width="150" height="150" viewBox="0 0 150 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="150" height="150" fill="#ffffff" />
+                    <rect x="10" y="10" width="38" height="38" rx="4" fill="#183d38" />
+                    <rect x="16" y="16" width="26" height="26" rx="2" fill="#ffffff" />
+                    <rect x="22" y="22" width="14" height="14" rx="2" fill="#183d38" />
+                    <rect x="102" y="10" width="38" height="38" rx="4" fill="#183d38" />
+                    <rect x="108" y="16" width="26" height="26" rx="2" fill="#ffffff" />
+                    <rect x="114" y="22" width="14" height="14" rx="2" fill="#183d38" />
+                    <rect x="10" y="102" width="38" height="38" rx="4" fill="#183d38" />
+                    <rect x="16" y="108" width="26" height="26" rx="2" fill="#ffffff" />
+                    <rect x="22" y="114" width="14" height="14" rx="2" fill="#183d38" />
+                    <rect x="56" y="14" width="8" height="8" fill="#183d38" />
+                    <rect x="70" y="14" width="8" height="8" fill="#183d38" />
+                    <rect x="84" y="14" width="8" height="8" fill="#183d38" />
+                    <rect x="56" y="28" width="16" height="8" fill="#183d38" />
+                    <rect x="80" y="28" width="12" height="8" fill="#183d38" />
+                    <rect x="14" y="56" width="16" height="8" fill="#183d38" />
+                    <rect x="38" y="56" width="10" height="8" fill="#183d38" />
+                    <rect x="56" y="56" width="14" height="14" fill="#183d38" />
+                    <rect x="78" y="56" width="16" height="8" fill="#183d38" />
+                    <rect x="102" y="56" width="10" height="8" fill="#183d38" />
+                    <rect x="120" y="56" width="16" height="8" fill="#183d38" />
+                    <rect x="14" y="72" width="8" height="16" fill="#183d38" />
+                    <rect x="30" y="72" width="18" height="8" fill="#183d38" />
+                    <rect x="56" y="78" width="8" height="18" fill="#183d38" />
+                    <rect x="72" y="72" width="14" height="10" fill="#183d38" />
+                    <rect x="94" y="72" width="18" height="16" fill="#183d38" />
+                    <rect x="120" y="72" width="16" height="16" fill="#183d38" />
+                    <rect x="56" y="104" width="14" height="14" fill="#183d38" />
+                    <rect x="78" y="98" width="12" height="18" fill="#183d38" />
+                    <rect x="98" y="96" width="14" height="10" fill="#183d38" />
+                    <rect x="120" y="96" width="16" height="8" fill="#183d38" />
+                    <rect x="56" y="126" width="16" height="10" fill="#183d38" />
+                    <rect x="80" y="124" width="10" height="12" fill="#183d38" />
+                    <rect x="98" y="114" width="14" height="22" fill="#183d38" />
+                    <rect x="120" y="112" width="16" height="14" fill="#183d38" />
+                  </svg>
+                </div>
+                <span class="qr-token-string">ETK-JP3-882194</span>
+                <span class="qr-scan-hint">Pindai di turnstile gerbang masuk</span>
+              </div>
+
+              <div class="ticket-checkin-status-row">
+                <span class="ticket-status-pill-amber" id="ticketCheckinPill" title="Klik untuk ubah status check-in">
+                  <span id="ticketStatusDot" style="display: inline-block; width: 6px; height: 6px; border-radius: 50%; background-color: #b45309;"></span>
+                  <span id="ticketStatusText">Status: Belum Check-In</span>
+                </span>
+              </div>
+
+              <div class="eticket-security-seal-row">
+                <div style="display: flex; align-items: center; gap: 6px;">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                  </svg>
+                  <span>Enkripsi Resmi Pemkot Batu</span>
+                </div>
+                <span style="font-family: monospace; font-weight: 700;">SEC-VERIFIED-V2</span>
+              </div>
+            </div>
+
+            <div class="order-finance-card">
+              <div class="refund-card-top" style="margin-bottom: 16px;">
+                <div style="display: flex; align-items: center; gap: 8px;">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#183d38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                    <line x1="2" y1="10" x2="22" y2="10"></line>
+                  </svg>
+                  <span class="refund-card-title">Rincian Pembayaran</span>
+                </div>
+                <span style="font-size: 11.5px; font-weight: 600; color: #4b5563; background-color: #f3f4f6; padding: 2px 8px; border-radius: 4px;">Lunas</span>
+              </div>
+
+              <div class="finance-breakdown-list">
+                <div class="finance-line-item">
+                  <span>2x Tiket Dewasa (@ Rp 100.000)</span>
+                  <span class="finance-line-val">Rp 200.000</span>
+                </div>
+                <div class="finance-line-item">
+                  <span>1x Tiket Anak (@ Rp 75.000)</span>
+                  <span class="finance-line-val">Rp 75.000</span>
+                </div>
+                <div class="finance-line-item">
+                  <span>Asuransi Jasa Raharja</span>
+                  <span class="finance-line-val">Rp 15.000</span>
+                </div>
+                <div class="finance-line-item">
+                  <span>Diskon Promo Akhir Pekan</span>
+                  <span class="finance-line-val finance-discount-text">- Rp 10.000</span>
+                </div>
+              </div>
+
+              <div class="finance-total-row">
+                <div class="finance-total-left">
+                  <span class="finance-total-title">Total Pembayaran</span>
+                  <span class="finance-tax-sub">Termasuk PPN 11%</span>
+                </div>
+                <span class="finance-total-val-huge">Rp 280.000</span>
+              </div>
+
+              <div class="finance-meta-box">
+                <div class="finance-meta-row">
+                  <span class="finance-meta-label">Metode Pembayaran</span>
+                  <span class="finance-meta-val">QRIS BCA</span>
+                </div>
+                <div class="finance-meta-row">
+                  <span class="finance-meta-label">ID Transaksi / RRN</span>
+                  <span class="finance-meta-val" style="font-family: monospace;">TRX-20241023-009</span>
+                </div>
+                <div class="finance-meta-row">
+                  <span class="finance-meta-label">Waktu Pembayaran</span>
+                  <span class="finance-meta-val">23 Okt 2024, 16:42:18 WIB</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <div id="toastMessage" class="toast-popup"></div>
+  <script src="script.js"></script>
+</body>
+</html>

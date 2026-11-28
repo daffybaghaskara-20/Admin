@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Verifikasi QR E-Tiket - Admin Portal DESTINASI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="admin-layout">
+    <aside class="admin-sidebar">
+      <div>
+        <a href="index.html" class="sidebar-brand">
+          <img src="assets/logo.png" alt="Logo DESTINASI" class="brand-badge-logo">
+          <div class="brand-text-block">
+            <span class="brand-title" style="letter-spacing: 0.8px;">DESTINASI</span>
+            <span class="brand-subtext" style="font-size: 11px; color: #718e87; display: block; font-weight: 500;">Admin Portal</span>
+          </div>
+        </a>
+
+        <nav class="sidebar-nav">
+          <a href="index.html" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="7" height="7"></rect>
+              <rect x="14" y="3" width="7" height="7"></rect>
+              <rect x="14" y="14" width="7" height="7"></rect>
+              <rect x="3" y="14" width="7" height="7"></rect>
+            </svg>
+            <span>Dashboard</span>
+          </a>
+
+          <a href="destinasi.html" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m8 3 4 8 5-5 5 15H2L8 3z"></path>
+            </svg>
+            <span>Destinasi</span>
+          </a>
+
+          <a href="index.html#pesanan" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="6" width="18" height="12" rx="2"></rect>
+              <line x1="8" y1="12" x2="16" y2="12"></line>
+            </svg>
+            <span>Kuota &amp; Tiket</span>
+          </a>
+
+          <a href="pesanan.html" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="16" y1="13" x2="8" y2="13"></line>
+              <line x1="16" y1="17" x2="8" y2="17"></line>
+            </svg>
+            <span>Transaksi</span>
+          </a>
+
+          <a href="verifikasi.html" class="nav-item active">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 7V5a2 2 0 0 1 2-2h2"></path>
+              <path d="M17 3h2a2 2 0 0 1 2 2v2"></path>
+              <path d="M21 17v2a2 2 0 0 1-2 2h-2"></path>
+              <path d="M7 21H5a2 2 0 0 1-2-2v-2"></path>
+              <line x1="7" y1="12" x2="17" y2="12"></line>
+            </svg>
+            <span>Verifikasi Tiket</span>
+          </a>
+
+          <a href="wisatawan.html" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+              <circle cx="9" cy="7" r="4"></circle>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+            </svg>
+            <span>Wisatawan</span>
+          </a>
+
+          <a href="laporan.html" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="20" x2="18" y2="10"></line>
+              <line x1="12" y1="20" x2="12" y2="4"></line>
+              <line x1="6" y1="20" x2="6" y2="14"></line>
+            </svg>
+            <span>Laporan</span>
+          </a>
+
+          <a href="ulasan.html" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+              <polygon points="12 7 13.5 10 17 10.5 14.5 13 15 16.5 12 15 9 16.5 9.5 13 7 10.5 10.5 10 12 7" fill="currentColor"></polygon>
+            </svg>
+            <span>Ulasan &amp; Rating</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="sidebar-footer">
+        <div class="sidebar-user-profile" style="justify-content: space-between; width: 100%;">
+          <div>
+            <span style="font-size: 11px; text-transform: uppercase; font-weight: 700; color: #718e87; letter-spacing: 0.5px; display: block;">POS GATE</span>
+            <span style="font-size: 13.5px; font-weight: 700; color: #183d38;">Gate Wonokitri 01</span>
+          </div>
+          <span style="display: inline-block; width: 8px; height: 8px; border-radius: 50%; background-color: #10b981;"></span>
+        </div>
+      </div>
+    </aside>
+
+    <main class="admin-main">
+      <header class="admin-topbar">
+        <div class="topbar-breadcrumb">
+          <span class="crumb-parent">Portal Admin</span>
+          <span class="breadcrumb-sep">&rsaquo;</span>
+          <span class="breadcrumb-active">Gate Wonokitri</span>
+        </div>
+        <div class="topbar-right-group">
+          <div class="topbar-live-data">
+            <span class="live-dot-green"></span>
+            <span>Petugas Pintu - Gate Wonokitri</span>
+          </div>
+          <div class="avatar-circle-sm" style="background-color: #f0f7f4; color: #0c514a; border: 1px solid #d2e4dd;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+          </div>
+        </div>
+      </header>
+
+      <div class="admin-content">
+        <div class="verify-success-top-row">
+          <div>
+            <h1 class="page-main-heading" style="margin-bottom: 4px;">Verifikasi QR E-Tiket</h1>
+            <p class="page-main-subheading" style="margin: 0;">Status validasi gerbang &amp; otorisasi akses rombongan</p>
+          </div>
+          <div class="gate-status-pill" id="gateStatusCountdown">
+            <span class="gate-pulse-dot"></span>
+            <span id="gateCountdownText">Status Gerbang 01: Terbuka Otomatis (30s)</span>
+          </div>
+        </div>
+
+        <div class="verify-result-layout">
+          <div class="verify-result-left">
+            <div class="verify-success-main-card">
+              <div class="verify-success-center-header">
+                <div class="verify-success-icon-wrap">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#15803d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                </div>
+                <span class="cloud-sync-tag">SINKRONISASI CLOUD BERHASIL</span>
+                <h2 class="verify-success-title">E-Tiket Valid &amp; Berhasil Check-In</h2>
+                <p class="verify-success-subtitle">Akses masuk gerbang telah disetujui untuk rombongan wisata</p>
+                <span class="verify-success-timestamp">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polyline points="12 6 12 12 16 14"></polyline>
+                  </svg>
+                  <span>Kamis, 24 Oktober 2024 &bull; 09:42:18 WIB</span>
+                </span>
+              </div>
+
+              <div class="verify-meta-grid-boxes">
+                <div class="verify-info-box-item">
+                  <span class="verify-box-label">KODE BOOKING</span>
+                  <div class="verify-box-val verify-box-val-with-copy">
+                    <span id="bookingCodeVal" style="font-family: monospace; font-weight: 800;">#MLG-2410-8821</span>
+                    <button type="button" id="btnCopyBookingCode" class="btn-copy-email" title="Salin Kode Booking">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="verify-info-box-item">
+                  <span class="verify-box-label">PEMEGANG TIKET</span>
+                  <span class="verify-box-val">Folk Valley</span>
+                </div>
+
+                <div class="verify-info-box-item">
+                  <span class="verify-box-label">KATEGORI ROMBONGAN</span>
+                  <span class="verify-box-val">4 Orang (Domestik)</span>
+                </div>
+              </div>
+
+              <div class="verify-dest-gate-box">
+                <div>
+                  <span class="verify-box-label" style="display: block; margin-bottom: 4px;">DESTINASI &amp; AKTIVITAS</span>
+                  <div style="display: flex; align-items: center; gap: 8px; font-weight: 700; color: #183d38; font-size: 14px;">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#718e87" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+                    </svg>
+                    <span>Jeep Bromo Sunrise via Wonokitri</span>
+                  </div>
+                </div>
+                <div>
+                  <span class="verify-box-label" style="display: block; margin-bottom: 4px;">PINTU MASUK</span>
+                  <div style="font-weight: 800; color: #183d38; font-size: 14px;">
+                    Pos Gerbang Wonokitri 01
+                  </div>
+                </div>
+              </div>
+
+              <div class="wristband-section">
+                <div class="wristband-section-header">
+                  <span class="wristband-title">Penerbitan Gelang Fisik &amp; Akses Gerbang</span>
+                  <span class="wristband-count-tag">4 Gelang Aktif</span>
+                </div>
+
+                <div class="wristband-grid-4">
+                  <div class="wristband-card">
+                    <div class="wristband-top-row">
+                      <span>WRIST-01</span>
+                      <span style="display: inline-block; width: 6px; height: 6px; border-radius: 50%; background-color: #10b981;"></span>
+                    </div>
+                    <span class="wristband-name">Danang P. (K)</span>
+                    <span class="wristband-desc">Dewasa &bull; ID: 3507***</span>
+                    <span class="wristband-status-unlocked">
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                        <path d="M7 11V7a5 5 0 0 1 9.9-1"></path>
+                      </svg>
+                      <span>Terbuka</span>
+                    </span>
+                  </div>
+
+                  <div class="wristband-card">
+                    <div class="wristband-top-row">
+                      <span>WRIST-02</span>
+                      <span style="display: inline-block; width: 6px; height: 6px; border-radius: 50%; background-color: #10b981;"></span>
+                    </div>
+                    <span class="wristband-name">Rina Wulandari</span>
+                    <span class="wristband-desc">Dewasa &bull; ID: 3507***</span>
+                    <span class="wristband-status-unlocked">
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                        <path d="M7 11V7a5 5 0 0 1 9.9-1"></path>
+                      </svg>
+                      <span>Terbuka</span>
+                    </span>
+                  </div>
+
+                  <div class="wristband-card">
+                    <div class="wristband-top-row">
+                      <span>WRIST-03</span>
+                      <span style="display: inline-block; width: 6px; height: 6px; border-radius: 50%; background-color: #10b981;"></span>
+                    </div>
+                    <span class="wristband-name">Bagas Pratama</span>
+                    <span class="wristband-desc">Remaja &bull; ID: Pelajar</span>
+                    <span class="wristband-status-unlocked">
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                        <path d="M7 11V7a5 5 0 0 1 9.9-1"></path>
+                      </svg>
+                      <span>Terbuka</span>
+                    </span>
+                  </div>
+
+                  <div class="wristband-card">
+                    <div class="wristband-top-row">
+                      <span>WRIST-04</span>
+                      <span style="display: inline-block; width: 6px; height: 6px; border-radius: 50%; background-color: #10b981;"></span>
+                    </div>
+                    <span class="wristband-name">Siti Aminah</span>
+                    <span class="wristband-desc">Lansia &bull; ID: 3508***</span>
+                    <span class="wristband-status-unlocked">
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                        <path d="M7 11V7a5 5 0 0 1 9.9-1"></path>
+                      </svg>
+                      <span>Terbuka</span>
+                    </span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="verify-operator-strip">
+                <div class="verify-operator-left">
+                  <div class="operator-avatar-circle">AF</div>
+                  <span style="font-weight: 700; color: #183d38;">Ahmad Fauzi <span style="font-weight: normal; color: #718e87;">(STF-004)</span></span>
+                </div>
+                <div class="verify-operator-right">
+                  <span style="display: inline-block; width: 6px; height: 6px; border-radius: 50%; background-color: #10b981;"></span>
+                  <span>Gate Pos 01 &bull; Latensi 18ms</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="verify-success-actions-row">
+              <a href="verifikasi.html" class="btn-scan-next" id="btnScanNext">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 7V5a2 2 0 0 1 2-2h2"></path>
+                  <path d="M17 3h2a2 2 0 0 1 2 2v2"></path>
+                  <path d="M21 17v2a2 2 0 0 1-2 2h-2"></path>
+                  <path d="M7 21H5a2 2 0 0 1-2-2v-2"></path>
+                  <line x1="7" y1="12" x2="17" y2="12"></line>
+                </svg>
+                <span>Pindai E-Tiket Berikutnya</span>
+              </a>
+              <button type="button" class="btn-print-ticket-physical" id="btnPrintPhysicalTicket">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="6 9 6 2 18 2 18 9"></polyline>
+                  <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+                  <rect x="6" y="14" width="12" height="8"></rect>
+                </svg>
+                <span>Cetak Tiket Fisik</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="verify-result-right">
+            <div class="shift-recap-card">
+              <div class="shift-recap-header">
+                <span class="shift-recap-title">Rekapitulasi Shift Gate 01</span>
+                <span class="shift-recap-hours">Pagi (06:00 - 14:00)</span>
+              </div>
+
+              <div class="shift-stat-two-cols">
+                <div class="shift-stat-box">
+                  <span class="shift-stat-label">Total Pax Lolos</span>
+                  <span class="shift-stat-num" id="statPaxLolos">428</span>
+                  <span class="shift-stat-trend">+4 barusan</span>
+                </div>
+                <div class="shift-stat-box">
+                  <span class="shift-stat-label">Kendaraan / Jeep</span>
+                  <span class="shift-stat-num">86</span>
+                  <span class="shift-stat-sub">Kapasitas 68%</span>
+                </div>
+              </div>
+
+              <div class="shift-progress-box">
+                <div class="shift-progress-label-row">
+                  <span class="shift-progress-name">Sisa Kuota Harian</span>
+                  <span class="shift-progress-val">260 Pax (1.240 terpakai)</span>
+                </div>
+                <div class="shift-progress-track">
+                  <div class="shift-progress-bar" style="width: 82.6%;"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="gate-help-card">
+              <h3 class="gate-help-title">Bantuan &amp; Protokol Gerbang</h3>
+              <p class="gate-help-text">Jika QR Code tidak terbaca atau ada kendala rombongan, lakukan verifikasi manual melalui menu Pencarian Transaksi atau hubungi Pengawas Pos.</p>
+              <div class="gate-help-actions">
+                <a href="javascript:void(0)" class="gate-help-link" id="btnHelpDispatcher">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                  <span>Dispatcher</span>
+                </a>
+                <a href="javascript:void(0)" class="gate-help-link" id="btnHelpSopGate">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
+                    <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                  </svg>
+                  <span>SOP Gate</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <div id="toastMessage" class="toast-popup"></div>
+  <script src="script.js"></script>
+</body>
+</html>

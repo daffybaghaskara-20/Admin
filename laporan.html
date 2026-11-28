@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laporan Penjualan &amp; Keuangan - Admin Portal DESTINASI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="admin-layout">
+    <aside class="admin-sidebar">
+      <div>
+        <a href="index.html" class="sidebar-brand">
+          <img src="assets/logo.png" alt="Logo DESTINASI" class="brand-badge-logo">
+          <div class="brand-text-block">
+            <span class="brand-title" style="letter-spacing: 0.8px;">DESTINASI</span>
+            <span class="brand-subtext" style="font-size: 11px; color: #718e87; display: block; font-weight: 500;">Admin Portal</span>
+          </div>
+        </a>
+
+        <nav class="sidebar-nav">
+          <a href="index.html" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="7" height="7"></rect>
+              <rect x="14" y="3" width="7" height="7"></rect>
+              <rect x="14" y="14" width="7" height="7"></rect>
+              <rect x="3" y="14" width="7" height="7"></rect>
+            </svg>
+            <span>Dashboard</span>
+          </a>
+
+          <a href="destinasi.html" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m8 3 4 8 5-5 5 15H2L8 3z"></path>
+            </svg>
+            <span>Destinasi</span>
+          </a>
+
+          <a href="index.html#pesanan" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="6" width="18" height="12" rx="2"></rect>
+              <line x1="8" y1="12" x2="16" y2="12"></line>
+            </svg>
+            <span>Kuota &amp; Tiket</span>
+          </a>
+
+          <a href="pesanan.html" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="16" y1="13" x2="8" y2="13"></line>
+              <line x1="16" y1="17" x2="8" y2="17"></line>
+            </svg>
+            <span>Transaksi</span>
+          </a>
+
+          <a href="verifikasi.html" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 7V5a2 2 0 0 1 2-2h2"></path>
+              <path d="M17 3h2a2 2 0 0 1 2 2v2"></path>
+              <path d="M21 17v2a2 2 0 0 1-2 2h-2"></path>
+              <path d="M7 21H5a2 2 0 0 1-2-2v-2"></path>
+              <line x1="7" y1="12" x2="17" y2="12"></line>
+            </svg>
+            <span>Verifikasi Tiket</span>
+          </a>
+
+          <a href="ulasan.html" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+              <polygon points="12 7 13.5 10 17 10.5 14.5 13 15 16.5 12 15 9 16.5 9.5 13 7 10.5 10.5 10 12 7" fill="currentColor"></polygon>
+            </svg>
+            <span>Ulasan &amp; Rating</span>
+          </a>
+
+          <a href="wisatawan.html" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+              <circle cx="9" cy="7" r="4"></circle>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+            </svg>
+            <span>Wisatawan</span>
+          </a>
+
+          <a href="laporan.html" class="nav-item active">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="20" x2="18" y2="10"></line>
+              <line x1="12" y1="20" x2="12" y2="4"></line>
+              <line x1="6" y1="20" x2="6" y2="14"></line>
+            </svg>
+            <span>Laporan</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="sidebar-footer">
+        <div class="sidebar-user-profile">
+          <div class="avatar-circle-sm" style="background-color: #d8ece5; color: #0c514a;">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+          </div>
+          <div class="user-meta-info">
+            <span class="user-name-truncated">Admin</span>
+            <span class="user-email-text">Gate Wonokitri</span>
+          </div>
+          <button type="button" id="btnAdminLogout" class="btn-logout" title="Keluar / Logout">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path>
+              <polyline points="16 17 21 12 16 7"></polyline>
+              <line x1="21" y1="12" x2="9" y2="12"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <main class="admin-main">
+      <header class="admin-topbar">
+        <div class="topbar-breadcrumb">
+          <span class="crumb-parent">Laporan Keuangan</span>
+          <span class="breadcrumb-sep">/</span>
+          <span class="breadcrumb-active" id="crumbPeriodText">Oktober 2024</span>
+        </div>
+        <div class="topbar-right-group">
+          <div class="topbar-live-data">
+            <span class="live-dot-green"></span>
+            <span>Rekap Otomatis Aktif</span>
+          </div>
+          <span class="banner-bullet">&bull;</span>
+          <span class="topbar-date-display">Pembaruan: 24 Okt 2024, 23:59</span>
+        </div>
+      </header>
+
+      <div class="admin-content">
+        <div class="page-title-action-row">
+          <div>
+            <h1 class="page-main-heading">Laporan Penjualan &amp; Keuangan</h1>
+            <p class="page-main-subheading">Konsolidasi kas masuk tiket destinasi dan status settlement operasional.</p>
+          </div>
+          <div class="header-actions-flex">
+            <div class="period-select-wrap">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#718e87" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="period-icon">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+              </svg>
+              <select id="financePeriodSelect" class="select-period-control">
+                <option value="okt2024" selected>Okt 2024</option>
+                <option value="sep2024">Sep 2024</option>
+                <option value="agu2024">Agu 2024</option>
+              </select>
+            </div>
+
+            <button type="button" id="btnExportFinance" class="btn-outline-action">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Ekspor</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="finance-kpi-grid">
+          <div class="finance-kpi-card">
+            <span class="finance-kpi-title">PENDAPATAN</span>
+            <div class="finance-kpi-val" id="kpiGross">Rp 342.850.000</div>
+            <div class="finance-kpi-note"><strong class="text-teal">+14.2%</strong> vs bln lalu</div>
+          </div>
+
+          <div class="finance-kpi-card">
+            <span class="finance-kpi-title">TOTAL TIKET TERJUAL</span>
+            <div class="finance-kpi-val" id="kpiPax">8.650 <span class="pax-unit-sub">Pax</span></div>
+            <div class="finance-kpi-note">92% domestik &bull; 8% wisman</div>
+          </div>
+
+          <div class="finance-kpi-card">
+            <span class="finance-kpi-title">REFUND DISETUJUI</span>
+            <div class="finance-kpi-val text-red" id="kpiRefundVal">Rp 4.120.000</div>
+            <div class="finance-kpi-note">14 transaksi pembatalan</div>
+          </div>
+
+          <div class="finance-kpi-card">
+            <span class="finance-kpi-title">PENDAPATAN BERSIH</span>
+            <div class="finance-kpi-val text-teal" id="kpiNet">Rp 338.730.000</div>
+            <div class="finance-kpi-note">Realisasi kas 98.8%</div>
+          </div>
+        </div>
+
+        <div class="finance-middle-grid">
+          <div class="finance-card">
+            <div class="finance-card-header">
+              <div>
+                <h3 class="finance-card-title">Distribusi Pendapatan per Destinasi</h3>
+                <p class="finance-card-subtitle">Proporsi pemasukan bruto berdasarkan destinasi Malang Raya</p>
+              </div>
+              <span class="finance-card-meta">5 Destinasi</span>
+            </div>
+
+            <div class="dest-dist-list">
+              <div class="dest-dist-item">
+                <div class="dist-row-label">
+                  <span class="dist-dest-name">Taman Nasional Bromo Tengger Semeru</span>
+                  <div class="dist-val-group">
+                    <span class="dist-amount">Rp 168.400.000</span>
+                    <span class="dist-percent">49.7%</span>
+                  </div>
+                </div>
+                <div class="dist-progress-track">
+                  <div class="dist-progress-fill" style="width: 49.7%;"></div>
+                </div>
+              </div>
+
+              <div class="dest-dist-item">
+                <div class="dist-row-label">
+                  <span class="dist-dest-name">Jatim Park 3 &amp; Dino Park</span>
+                  <div class="dist-val-group">
+                    <span class="dist-amount">Rp 96.200.000</span>
+                    <span class="dist-percent">28.4%</span>
+                  </div>
+                </div>
+                <div class="dist-progress-track">
+                  <div class="dist-progress-fill" style="width: 28.4%;"></div>
+                </div>
+              </div>
+
+              <div class="dest-dist-item">
+                <div class="dist-row-label">
+                  <span class="dist-dest-name">Museum Angkut Kota Batu</span>
+                  <div class="dist-val-group">
+                    <span class="dist-amount">Rp 44.500.000</span>
+                    <span class="dist-percent">13.1%</span>
+                  </div>
+                </div>
+                <div class="dist-progress-track">
+                  <div class="dist-progress-fill" style="width: 13.1%;"></div>
+                </div>
+              </div>
+
+              <div class="dest-dist-item">
+                <div class="dist-row-label">
+                  <span class="dist-dest-name">Predator Fun Park</span>
+                  <div class="dist-val-group">
+                    <span class="dist-amount">Rp 18.250.000</span>
+                    <span class="dist-percent">5.4%</span>
+                  </div>
+                </div>
+                <div class="dist-progress-track">
+                  <div class="dist-progress-fill" style="width: 5.4%;"></div>
+                </div>
+              </div>
+
+              <div class="dest-dist-item">
+                <div class="dist-row-label">
+                  <span class="dist-dest-name">Wisata Petik Apel Agro Wisata</span>
+                  <div class="dist-val-group">
+                    <span class="dist-amount">Rp 11.380.000</span>
+                    <span class="dist-percent">3.4%</span>
+                  </div>
+                </div>
+                <div class="dist-progress-track">
+                  <div class="dist-progress-fill" style="width: 3.4%;"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="dest-dist-footer">
+              <span class="dist-footer-label">Total Konsolidasi</span>
+              <span class="dist-footer-val">Rp 338.730.000</span>
+            </div>
+          </div>
+
+          <div class="finance-card">
+            <div class="finance-card-header">
+              <div>
+                <h3 class="finance-card-title">Penyaluran Dana</h3>
+                <p class="finance-card-subtitle">Jadwal pencairan &amp; pembagian escrow</p>
+              </div>
+            </div>
+
+            <div class="escrow-info-list">
+              <div class="escrow-row">
+                <span class="escrow-label">Rekening Escrow</span>
+                <span class="escrow-val-bold">BCA Virtual Account</span>
+              </div>
+              <div class="escrow-row">
+                <span class="escrow-label">Jadwal Vendor</span>
+                <span class="escrow-val-bold">Setiap Jumat</span>
+              </div>
+              <div class="escrow-row" style="border-bottom: none;">
+                <span class="escrow-label">Pencairan Berikutnya</span>
+                <span class="escrow-val-bold text-teal">25 Okt 2024</span>
+              </div>
+            </div>
+
+            <div class="channel-section">
+              <span class="channel-sec-title">KANAL PEMBAYARAN TERBANYAK</span>
+              <div class="channel-row">
+                <span class="channel-name">QRIS Dinamis</span>
+                <span class="channel-pct">54%</span>
+              </div>
+              <div class="channel-row">
+                <span class="channel-name">Virtual Account</span>
+                <span class="channel-pct">36%</span>
+              </div>
+              <div class="channel-row">
+                <span class="channel-name">Kartu Online</span>
+                <span class="channel-pct">10%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="dest-table-card" style="margin-top: 24px;">
+          <div class="table-card-header-flex">
+            <div>
+              <h3 class="table-block-title">Rincian Arus Kas Harian</h3>
+              <p class="table-block-subtitle">Log pembukuan transaksi tiket terverifikasi per tanggal</p>
+            </div>
+            <div class="search-input-wrap">
+              <svg class="search-icon-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#718e87" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <input type="text" id="dailySearchInput" class="search-control-input search-pill-style" placeholder="Cari tanggal...">
+            </div>
+          </div>
+
+          <table class="dest-data-table daily-cash-table">
+            <thead>
+              <tr>
+                <th>PERIODE</th>
+                <th>TX</th>
+                <th>DOMESTIK</th>
+                <th>WISMAN</th>
+                <th>REFUND</th>
+                <th>TOTAL BERSIH</th>
+                <th>STATUS</th>
+              </tr>
+            </thead>
+            <tbody id="dailyCashTableBody">
+              <tr data-period="24 Okt 2024" data-tx="412" data-dom="580" data-wis="34" data-ref="Rp 120.000" data-net="Rp 23.450.000">
+                <td>
+                  <span class="period-date-bold">24 Okt 2024</span>
+                  <span class="period-tag-sub">Hari Ini</span>
+                </td>
+                <td class="tx-cell">412</td>
+                <td class="dom-cell">580</td>
+                <td class="wisman-cell">34</td>
+                <td><span class="ref-val-red">Rp 120.000</span></td>
+                <td><span class="net-cash-bold">Rp 23.450.000</span></td>
+                <td>
+                  <span class="badge-sync">
+                    <span class="status-dot green"></span>
+                    <span>Sinkron</span>
+                  </span>
+                </td>
+              </tr>
+
+              <tr data-period="23 Okt 2024" data-tx="589" data-dom="790" data-wis="42" data-ref="Rp 0" data-net="Rp 31.820.000">
+                <td><span class="period-date-bold">23 Okt 2024</span></td>
+                <td class="tx-cell">589</td>
+                <td class="dom-cell">790</td>
+                <td class="wisman-cell">42</td>
+                <td><span class="ref-val-zero">Rp 0</span></td>
+                <td><span class="net-cash-bold">Rp 31.820.000</span></td>
+                <td>
+                  <span class="badge-sync">
+                    <span class="status-dot green"></span>
+                    <span>Sinkron</span>
+                  </span>
+                </td>
+              </tr>
+
+              <tr data-period="22 Okt 2024" data-tx="514" data-dom="675" data-wis="28" data-ref="Rp 350.000" data-net="Rp 26.900.000">
+                <td><span class="period-date-bold">22 Okt 2024</span></td>
+                <td class="tx-cell">514</td>
+                <td class="dom-cell">675</td>
+                <td class="wisman-cell">28</td>
+                <td><span class="ref-val-red">Rp 350.000</span></td>
+                <td><span class="net-cash-bold">Rp 26.900.000</span></td>
+                <td>
+                  <span class="badge-sync">
+                    <span class="status-dot green"></span>
+                    <span>Sinkron</span>
+                  </span>
+                </td>
+              </tr>
+
+              <tr data-period="21 Okt 2024" data-tx="460" data-dom="610" data-wis="19" data-ref="Rp 180.000" data-net="Rp 24.150.000">
+                <td><span class="period-date-bold">21 Okt 2024</span></td>
+                <td class="tx-cell">460</td>
+                <td class="dom-cell">610</td>
+                <td class="wisman-cell">19</td>
+                <td><span class="ref-val-red">Rp 180.000</span></td>
+                <td><span class="net-cash-bold">Rp 24.150.000</span></td>
+                <td>
+                  <span class="badge-sync">
+                    <span class="status-dot green"></span>
+                    <span>Sinkron</span>
+                  </span>
+                </td>
+              </tr>
+
+              <tr data-period="20 Okt 2024" data-tx="1.120" data-dom="1.480" data-wis="86" data-ref="Rp 650.000" data-net="Rp 58.740.000">
+                <td>
+                  <span class="period-date-bold">20 Okt 2024</span>
+                  <span class="period-tag-sub">Akhir Pekan</span>
+                </td>
+                <td class="tx-cell">1.120</td>
+                <td class="dom-cell">1.480</td>
+                <td class="wisman-cell">86</td>
+                <td><span class="ref-val-red">Rp 650.000</span></td>
+                <td><span class="net-cash-bold">Rp 58.740.000</span></td>
+                <td>
+                  <span class="badge-sync">
+                    <span class="status-dot green"></span>
+                    <span>Sinkron</span>
+                  </span>
+                </td>
+              </tr>
+
+              <tr data-period="19 Okt 2024" data-tx="1.045" data-dom="1.390" data-wis="78" data-ref="Rp 420.000" data-net="Rp 54.380.000">
+                <td>
+                  <span class="period-date-bold">19 Okt 2024</span>
+                  <span class="period-tag-sub">Akhir Pekan</span>
+                </td>
+                <td class="tx-cell">1.045</td>
+                <td class="dom-cell">1.390</td>
+                <td class="wisman-cell">78</td>
+                <td><span class="ref-val-red">Rp 420.000</span></td>
+                <td><span class="net-cash-bold">Rp 54.380.000</span></td>
+                <td>
+                  <span class="badge-sync">
+                    <span class="status-dot green"></span>
+                    <span>Sinkron</span>
+                  </span>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="table-pagination-footer">
+            <span class="pagination-info-text">Menampilkan 6 dari 24 hari operasional</span>
+            <div class="pagination-controls">
+              <button type="button" class="btn-page-arrow" disabled>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"></polyline></svg>
+              </button>
+              <button type="button" class="btn-page-num active">1</button>
+              <button type="button" class="btn-page-num">2</button>
+              <button type="button" class="btn-page-num">3</button>
+              <button type="button" class="btn-page-arrow">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <div id="dailyDetailModal" class="modal-admin-backdrop">
+    <div class="modal-admin-card">
+      <div class="modal-card-header">
+        <h3 class="modal-card-title">Rincian Arus Kas Harian</h3>
+        <button type="button" id="btnCloseDailyModal" class="btn-close-modal">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+      <div class="review-info-box">
+        <div class="review-row">
+          <span class="review-label">Periode Tanggal</span>
+          <span class="review-value" id="modalDailyPeriod">24 Okt 2024</span>
+        </div>
+        <div class="review-row">
+          <span class="review-label">Total Transaksi Tiket (TX)</span>
+          <span class="review-value" id="modalDailyTx">412 Transaksi</span>
+        </div>
+        <div class="review-row">
+          <span class="review-label">Wisatawan Domestik</span>
+          <span class="review-value" id="modalDailyDom">580 Pax</span>
+        </div>
+        <div class="review-row">
+          <span class="review-label">Wisatawan Mancanegara</span>
+          <span class="review-value" id="modalDailyWis">34 Pax</span>
+        </div>
+        <div class="review-row">
+          <span class="review-label">Refund Disetujui</span>
+          <span class="review-value text-red" id="modalDailyRef">Rp 120.000</span>
+        </div>
+        <div class="review-row" style="border-bottom: none;">
+          <span class="review-label">Total Kas Bersih Terkonsolidasi</span>
+          <span class="review-value text-teal" id="modalDailyNet">Rp 23.450.000</span>
+        </div>
+      </div>
+      <div class="modal-actions-bar">
+        <button type="button" id="btnCloseDailyBtn" class="btn-primary-action" style="width: 100%;">Tutup Rincian</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

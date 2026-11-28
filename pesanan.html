@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pesanan &amp; Refund - Admin Portal DESTINASI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="admin-layout">
+    <aside class="admin-sidebar">
+      <div>
+        <a href="index.html" class="sidebar-brand">
+          <img src="assets/logo.png" alt="Logo DESTINASI" class="brand-badge-logo">
+          <div class="brand-text-block">
+            <span class="brand-title" style="letter-spacing: 0.8px;">DESTINASI</span>
+            <span class="brand-subtext" style="font-size: 11px; color: #718e87; display: block; font-weight: 500;">Admin Portal</span>
+          </div>
+        </a>
+
+        <nav class="sidebar-nav">
+          <a href="index.html" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="7" height="7"></rect>
+              <rect x="14" y="3" width="7" height="7"></rect>
+              <rect x="14" y="14" width="7" height="7"></rect>
+              <rect x="3" y="14" width="7" height="7"></rect>
+            </svg>
+            <span>Dashboard</span>
+          </a>
+
+          <a href="destinasi.html" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m8 3 4 8 5-5 5 15H2L8 3z"></path>
+            </svg>
+            <span>Destinasi</span>
+          </a>
+
+          <a href="index.html#pesanan" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="6" width="18" height="12" rx="2"></rect>
+              <line x1="8" y1="12" x2="16" y2="12"></line>
+            </svg>
+            <span>Kuota &amp; Tiket</span>
+          </a>
+
+          <a href="pesanan.html" class="nav-item active">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="16" y1="13" x2="8" y2="13"></line>
+              <line x1="16" y1="17" x2="8" y2="17"></line>
+            </svg>
+            <span>Transaksi</span>
+          </a>
+
+          <a href="verifikasi.html" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 7V5a2 2 0 0 1 2-2h2"></path>
+              <path d="M17 3h2a2 2 0 0 1 2 2v2"></path>
+              <path d="M21 17v2a2 2 0 0 1-2 2h-2"></path>
+              <path d="M7 21H5a2 2 0 0 1-2-2v-2"></path>
+              <line x1="7" y1="12" x2="17" y2="12"></line>
+            </svg>
+            <span>Verifikasi Tiket</span>
+          </a>
+
+          <a href="ulasan.html" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+              <polygon points="12 7 13.5 10 17 10.5 14.5 13 15 16.5 12 15 9 16.5 9.5 13 7 10.5 10.5 10 12 7" fill="currentColor"></polygon>
+            </svg>
+            <span>Ulasan &amp; Rating</span>
+          </a>
+
+          <a href="wisatawan.html" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+              <circle cx="9" cy="7" r="4"></circle>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+            </svg>
+            <span>Wisatawan</span>
+          </a>
+
+          <a href="laporan.html" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="20" x2="18" y2="10"></line>
+              <line x1="12" y1="20" x2="12" y2="4"></line>
+              <line x1="6" y1="20" x2="6" y2="14"></line>
+            </svg>
+            <span>Laporan</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="sidebar-footer">
+        <div class="sidebar-user-profile">
+          <div class="avatar-circle-sm" style="background-color: #d8ece5; color: #0c514a;">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+          </div>
+          <div class="user-meta-info">
+            <span class="user-name-truncated">Admin</span>
+            <span class="user-email-text">Gate Wonokitri</span>
+          </div>
+          <button type="button" id="btnAdminLogout" class="btn-logout" title="Keluar / Logout">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path>
+              <polyline points="16 17 21 12 16 7"></polyline>
+              <line x1="21" y1="12" x2="9" y2="12"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <main class="admin-main">
+      <header class="admin-topbar">
+        <div class="topbar-plain-title">
+          <span>Pesanan &amp; Refund</span>
+        </div>
+        <div class="topbar-right-group">
+          <span class="topbar-date-display" id="adminDateDisplay">Kamis, 24 Okt 2024</span>
+          <div class="topbar-divider-vertical"></div>
+          <button type="button" class="btn-notification-bell" title="Notifikasi">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
+              <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+            </svg>
+          </button>
+          <div class="avatar-pill-op">OP</div>
+        </div>
+      </header>
+
+      <div class="admin-content">
+        <div class="page-title-action-row">
+          <div>
+            <h1 class="page-main-heading">Manajemen Transaksi &amp; Refund</h1>
+            <p class="page-main-subheading">Kelola data pemesanan e-tiket wisata dan verifikasi pengajuan pengembalian dana.</p>
+          </div>
+          <div>
+            <button type="button" id="btnEksporRekap" class="btn-outline-action">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Ekspor Rekap</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="order-kpi-row">
+          <div class="order-kpi-col">
+            <span class="order-kpi-label">Total Pesanan Bulan Ini</span>
+            <span class="order-kpi-val" id="kpiTotalPesanan">1.428</span>
+          </div>
+          <div class="order-kpi-col">
+            <span class="order-kpi-label">Menunggu Pembayaran</span>
+            <span class="order-kpi-val" id="kpiMenunggu">18</span>
+          </div>
+          <div class="order-kpi-col">
+            <span class="order-kpi-label">Pesanan Selesai / Lunas</span>
+            <span class="order-kpi-val text-green" id="kpiLunas">1.395</span>
+          </div>
+          <div class="order-kpi-col">
+            <span class="order-kpi-label">Butuh Verifikasi Refund</span>
+            <div class="order-kpi-val-group">
+              <span class="order-kpi-val text-red" id="kpiRefund">3</span>
+              <span class="order-kpi-subtext">antrean</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="orders-filter-toolbar">
+          <div class="order-tab-list">
+            <button type="button" class="order-tab-btn active" data-filter="all">Semua Pesanan <span class="tab-count">(1.428)</span></button>
+            <button type="button" class="order-tab-btn" data-filter="lunas">Lunas <span class="tab-count">(1.395)</span></button>
+            <button type="button" class="order-tab-btn" data-filter="menunggu">Menunggu <span class="tab-count">(18)</span></button>
+            <button type="button" class="order-tab-btn" data-filter="refund">Refund <span class="tab-count text-red">3</span></button>
+          </div>
+
+          <div class="order-controls-group">
+            <div class="search-input-wrap">
+              <svg class="search-icon-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#718e87" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <input type="text" id="orderSearchInput" class="search-control-input" placeholder="Cari pesanan...">
+            </div>
+
+            <select id="orderDestFilter" class="select-filter-control">
+              <option value="all">Semua Destinasi</option>
+              <option value="bromo">Paket Sunrise Bromo Jeep</option>
+              <option value="predator">Predator Fun-Park 4</option>
+              <option value="museum">Museum Angkut + D'Topeng</option>
+              <option value="terra">Flora Wisata San Terra De Laponte</option>
+              <option value="coban">Coban Rondo Camping Ground</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="dest-table-card">
+          <table class="dest-data-table orders-table">
+            <thead>
+              <tr>
+                <th>KODE</th>
+                <th>TANGGAL</th>
+                <th>WISATAWAN</th>
+                <th>DESTINASI</th>
+                <th>METODE</th>
+                <th>NOMINAL</th>
+                <th>STATUS</th>
+                <th style="text-align: right;">AKSI</th>
+              </tr>
+            </thead>
+            <tbody id="ordersTableBody">
+              <tr data-status="refund" data-code="#MLG-90342" data-tourist="Danendra Pratama" data-phone="+62 812-9844-3211" data-dest="Paket Sunrise Bromo Jeep" data-tickets="2 Tiket" data-reason="Force Majeure (Aktivitas Vulkanik Erupsi)" data-method="BCA VA" data-nominal="Rp 650.000" data-date="24 Okt 2024 • 06:45 WIB">
+                <td><span class="order-code-teal">#MLG-90342</span></td>
+                <td>
+                  <div class="order-date-main">24 Okt 2024</div>
+                  <div class="order-time-sub">06:45 WIB</div>
+                </td>
+                <td>
+                  <div class="tourist-name-bold">Danendra Pratama</div>
+                  <div class="tourist-phone-sub">+62 812-9844-3211</div>
+                </td>
+                <td>
+                  <div class="dest-name-text">Paket Sunrise Bromo Jeep</div>
+                  <div class="dest-meta-sub">2 Tiket &bull; Force Majeure</div>
+                </td>
+                <td><span class="order-method-text">BCA VA</span></td>
+                <td><span class="order-nominal-bold">Rp 650.000</span></td>
+                <td>
+                  <span class="badge-status-pill badge-refund">
+                    <span class="status-dot red"></span>
+                    <span>Pengajuan Refund</span>
+                  </span>
+                </td>
+                <td style="text-align: right;">
+                  <a href="tinjau-refund.html" class="btn-action-tinjau" style="text-decoration: none; display: inline-flex; align-items: center; justify-content: center;">Tinjau</a>
+                </td>
+              </tr>
+
+              <tr data-status="lunas" data-code="#MLG-2410-5509" data-tourist="Siti Rahmawati" data-phone="+62 813-8872-1102" data-dest="Predator Fun-Park 4" data-tickets="3 Tiket (2 Dewasa, 1 Anak)" data-method="QRIS BCA" data-nominal="Rp 280.000" data-date="23 Okt 2024 • 16:42 WIB">
+                <td><span class="order-code-teal">#MLG-2410-5509</span></td>
+                <td>
+                  <div class="order-date-main">23 Okt 2024</div>
+                  <div class="order-time-sub">16:42 WIB</div>
+                </td>
+                <td>
+                  <div class="tourist-name-bold">Siti Rahmawati</div>
+                  <div class="tourist-phone-sub">+62 813-8872-1102</div>
+                </td>
+                <td>
+                  <div class="dest-name-text">Predator Fun-Park 4</div>
+                  <div class="dest-meta-sub">3 Tiket &bull; Edukasi</div>
+                </td>
+                <td><span class="order-method-text">QRIS BCA</span></td>
+                <td><span class="order-nominal-bold">Rp 280.000</span></td>
+                <td>
+                  <span class="badge-status-pill badge-lunas">
+                    <span class="status-dot green"></span>
+                    <span>Lunas</span>
+                  </span>
+                </td>
+                <td style="text-align: right;">
+                  <a href="detail-pesanan.html" class="btn-action-detail" style="text-decoration: none; display: inline-flex; align-items: center; justify-content: center;">Detail</a>
+                </td>
+              </tr>
+
+              <tr data-status="lunas" data-code="#MLG-90341" data-tourist="Ahmad Faisal Siregar" data-phone="+62 813-2287-1990" data-dest="Museum Angkut + D'Topeng" data-tickets="4 Tiket Reguler" data-method="QRIS" data-nominal="Rp 480.000" data-date="24 Okt 2024 • 06:12 WIB">
+                <td><span class="order-code-teal">#MLG-90341</span></td>
+                <td>
+                  <div class="order-date-main">24 Okt 2024</div>
+                  <div class="order-time-sub">06:12 WIB</div>
+                </td>
+                <td>
+                  <div class="tourist-name-bold">Ahmad Faisal Siregar</div>
+                  <div class="tourist-phone-sub">+62 813-2287-1990</div>
+                </td>
+                <td>
+                  <div class="dest-name-text">Museum Angkut + D'Topeng</div>
+                  <div class="dest-meta-sub">4 Tiket Reguler</div>
+                </td>
+                <td><span class="order-method-text">QRIS</span></td>
+                <td><span class="order-nominal-bold">Rp 480.000</span></td>
+                <td>
+                  <span class="badge-status-pill badge-lunas">
+                    <span class="status-dot green"></span>
+                    <span>Lunas</span>
+                  </span>
+                </td>
+                <td style="text-align: right;">
+                  <a href="detail-pesanan.html" class="btn-action-detail" style="text-decoration: none; display: inline-flex; align-items: center; justify-content: center;">Detail</a>
+                </td>
+              </tr>
+
+              <tr data-status="lunas" data-code="#MLG-90340" data-tourist="Jessica Handayani" data-phone="+62 878-5512-4019" data-dest="Flora Wisata San Terra De Laponte" data-tickets="2 Tiket + Tram" data-method="Credit Card" data-nominal="Rp 190.000" data-date="24 Okt 2024 • 05:50 WIB">
+                <td><span class="order-code-teal">#MLG-90340</span></td>
+                <td>
+                  <div class="order-date-main">24 Okt 2024</div>
+                  <div class="order-time-sub">05:50 WIB</div>
+                </td>
+                <td>
+                  <div class="tourist-name-bold">Jessica Handayani</div>
+                  <div class="tourist-phone-sub">+62 878-5512-4019</div>
+                </td>
+                <td>
+                  <div class="dest-name-text">Flora Wisata San Terra De Laponte</div>
+                  <div class="dest-meta-sub">2 Tiket + Tram</div>
+                </td>
+                <td><span class="order-method-text">Credit Card</span></td>
+                <td><span class="order-nominal-bold">Rp 190.000</span></td>
+                <td>
+                  <span class="badge-status-pill badge-lunas">
+                    <span class="status-dot green"></span>
+                    <span>Lunas</span>
+                  </span>
+                </td>
+                <td style="text-align: right;">
+                  <a href="detail-pesanan.html" class="btn-action-detail" style="text-decoration: none; display: inline-flex; align-items: center; justify-content: center;">Detail</a>
+                </td>
+              </tr>
+
+              <tr data-status="menunggu" data-code="#MLG-90339" data-tourist="Bambang Triyono" data-phone="+62 821-4478-0012" data-dest="Coban Rondo Camping Ground" data-tickets="1 Kavling Tenda" data-method="Mandiri VA" data-nominal="Rp 275.000" data-date="24 Okt 2024 • 05:32 WIB">
+                <td><span class="order-code-teal">#MLG-90339</span></td>
+                <td>
+                  <div class="order-date-main">24 Okt 2024</div>
+                  <div class="order-time-sub">05:32 WIB</div>
+                </td>
+                <td>
+                  <div class="tourist-name-bold">Bambang Triyono</div>
+                  <div class="tourist-phone-sub">+62 821-4478-0012</div>
+                </td>
+                <td>
+                  <div class="dest-name-text">Coban Rondo Camping Ground</div>
+                  <div class="dest-meta-sub">1 Kavling Tenda</div>
+                </td>
+                <td><span class="order-method-text">Mandiri VA</span></td>
+                <td><span class="order-nominal-bold">Rp 275.000</span></td>
+                <td>
+                  <span class="badge-status-pill badge-menunggu">
+                    <span class="status-dot amber"></span>
+                    <span>Menunggu</span>
+                  </span>
+                </td>
+                <td style="text-align: right;">
+                  <a href="detail-pesanan.html" class="btn-action-detail" style="text-decoration: none; display: inline-flex; align-items: center; justify-content: center;">Detail</a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="table-pagination-footer">
+            <span class="pagination-info-text">Menampilkan 1–5 dari 1.428 data</span>
+            <div class="pagination-controls">
+              <button type="button" class="btn-page-arrow" disabled>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"></polyline></svg>
+              </button>
+              <button type="button" class="btn-page-num active">1</button>
+              <button type="button" class="btn-page-num">2</button>
+              <button type="button" class="btn-page-num">3</button>
+              <span class="pagination-ellipsis">&hellip;</span>
+              <button type="button" class="btn-page-num">286</button>
+              <button type="button" class="btn-page-arrow">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <div id="refundReviewModal" class="modal-admin-backdrop">
+    <div class="modal-admin-card">
+      <div class="modal-card-header">
+        <h3 class="modal-card-title">Verifikasi Pengajuan Refund</h3>
+        <button type="button" id="btnCloseRefundModal" class="btn-close-modal">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+      <div class="refund-detail-body">
+        <div class="review-info-box">
+          <div class="review-row">
+            <span class="review-label">Kode Pesanan</span>
+            <span class="review-value" id="modalRefundCode">#MLG-90342</span>
+          </div>
+          <div class="review-row">
+            <span class="review-label">Nama Wisatawan</span>
+            <span class="review-value" id="modalRefundTourist">Danendra Pratama</span>
+          </div>
+          <div class="review-row">
+            <span class="review-label">Kontak / Telepon</span>
+            <span class="review-value" id="modalRefundPhone">+62 812-9844-3211</span>
+          </div>
+          <div class="review-row">
+            <span class="review-label">Objek Destinasi</span>
+            <span class="review-value" id="modalRefundDest">Paket Sunrise Bromo Jeep (2 Tiket)</span>
+          </div>
+          <div class="review-row">
+            <span class="review-label">Metode Pembayaran</span>
+            <span class="review-value" id="modalRefundMethod">BCA Virtual Account</span>
+          </div>
+          <div class="review-row">
+            <span class="review-label">Nominal Refund</span>
+            <span class="review-value text-teal" id="modalRefundNominal">Rp 650.000</span>
+          </div>
+          <div class="review-row" style="border-bottom: none;">
+            <span class="review-label">Alasan Pengajuan</span>
+            <span class="review-value" id="modalRefundReason" style="color: #d93838; font-weight: 600;">Force Majeure</span>
+          </div>
+        </div>
+        <div class="modal-actions-bar">
+          <button type="button" id="btnRejectRefund" class="btn-cancel-modal" style="color:#d93838; border-color:#fecaca;">Tolak Pengajuan</button>
+          <button type="button" id="btnApproveRefund" class="btn-primary-action">Setujui &amp; Kembalikan Dana</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="orderDetailModal" class="modal-admin-backdrop">
+    <div class="modal-admin-card">
+      <div class="modal-card-header">
+        <h3 class="modal-card-title">Detail Reservasi E-Tiket</h3>
+        <button type="button" id="btnCloseDetailModal" class="btn-close-modal">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+      <div class="refund-detail-body">
+        <div class="review-info-box">
+          <div class="review-row">
+            <span class="review-label">Kode Booking</span>
+            <span class="review-value" id="modalDetailCode">#MLG-90341</span>
+          </div>
+          <div class="review-row">
+            <span class="review-label">Wisatawan</span>
+            <span class="review-value" id="modalDetailTourist">Ahmad Faisal Siregar</span>
+          </div>
+          <div class="review-row">
+            <span class="review-label">Nomor WhatsApp</span>
+            <span class="review-value" id="modalDetailPhone">+62 813-2287-1990</span>
+          </div>
+          <div class="review-row">
+            <span class="review-label">Destinasi</span>
+            <span class="review-value" id="modalDetailDest">Museum Angkut + D'Topeng</span>
+          </div>
+          <div class="review-row">
+            <span class="review-label">Metode Pembayaran</span>
+            <span class="review-value" id="modalDetailMethod">QRIS</span>
+          </div>
+          <div class="review-row">
+            <span class="review-label">Total Pembayaran</span>
+            <span class="review-value text-teal" id="modalDetailNominal">Rp 480.000</span>
+          </div>
+          <div class="review-row" style="border-bottom: none;">
+            <span class="review-label">Status Verifikasi</span>
+            <span class="review-value" id="modalDetailStatus" style="color: #0c7569; font-weight: 700;">Lunas &bull; Terverifikasi</span>
+          </div>
+        </div>
+        <div class="modal-actions-bar" style="display: flex; gap: 10px;">
+          <a href="detail-pesanan.html" class="btn-primary-action" style="text-decoration: none; display: flex; align-items: center; justify-content: center; flex: 1;">Lihat E-Tiket Lengkap</a>
+          <button type="button" id="btnCloseDetailBtn" class="btn-cancel-action" style="padding: 0 16px;">Tutup</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

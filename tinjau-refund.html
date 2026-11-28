@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tinjau Pengajuan Refund #RF-9821 - Admin Portal DESTINASI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="admin-layout">
+    <aside class="admin-sidebar">
+      <div>
+        <a href="index.html" class="sidebar-brand">
+          <img src="assets/logo.png" alt="Logo DESTINASI" class="brand-badge-logo">
+          <div class="brand-text-block">
+            <span class="brand-title" style="letter-spacing: 0.8px;">DESTINASI</span>
+            <span class="brand-subtext" style="font-size: 11px; color: #718e87; display: block; font-weight: 500;">Admin Portal</span>
+          </div>
+        </a>
+
+        <nav class="sidebar-nav">
+          <a href="index.html" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="7" height="7"></rect>
+              <rect x="14" y="3" width="7" height="7"></rect>
+              <rect x="14" y="14" width="7" height="7"></rect>
+              <rect x="3" y="14" width="7" height="7"></rect>
+            </svg>
+            <span>Dashboard</span>
+          </a>
+
+          <a href="destinasi.html" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m8 3 4 8 5-5 5 15H2L8 3z"></path>
+            </svg>
+            <span>Destinasi</span>
+          </a>
+
+          <a href="index.html#pesanan" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="6" width="18" height="12" rx="2"></rect>
+              <line x1="8" y1="12" x2="16" y2="12"></line>
+            </svg>
+            <span>Kuota &amp; Tiket</span>
+          </a>
+
+          <a href="pesanan.html" class="nav-item active">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="16" y1="13" x2="8" y2="13"></line>
+              <line x1="16" y1="17" x2="8" y2="17"></line>
+            </svg>
+            <span>Transaksi</span>
+          </a>
+
+          <a href="verifikasi.html" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 7V5a2 2 0 0 1 2-2h2"></path>
+              <path d="M17 3h2a2 2 0 0 1 2 2v2"></path>
+              <path d="M21 17v2a2 2 0 0 1-2 2h-2"></path>
+              <path d="M7 21H5a2 2 0 0 1-2-2v-2"></path>
+              <line x1="7" y1="12" x2="17" y2="12"></line>
+            </svg>
+            <span>Verifikasi Tiket</span>
+          </a>
+
+          <a href="ulasan.html" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+              <polygon points="12 7 13.5 10 17 10.5 14.5 13 15 16.5 12 15 9 16.5 9.5 13 7 10.5 10.5 10 12 7" fill="currentColor"></polygon>
+            </svg>
+            <span>Ulasan &amp; Rating</span>
+          </a>
+
+          <a href="wisatawan.html" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+              <circle cx="9" cy="7" r="4"></circle>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+            </svg>
+            <span>Wisatawan</span>
+          </a>
+
+          <a href="laporan.html" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="20" x2="18" y2="10"></line>
+              <line x1="12" y1="20" x2="12" y2="4"></line>
+              <line x1="6" y1="20" x2="6" y2="14"></line>
+            </svg>
+            <span>Laporan</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="sidebar-footer">
+        <div class="sidebar-user-profile">
+          <div class="avatar-circle-sm" style="background-color: #d8ece5; color: #0c514a;">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+          </div>
+          <div class="user-meta-info">
+            <span class="user-name-truncated">Pos Gate Wonokitri</span>
+            <span class="user-email-text" style="color: #0c7569; font-weight: 600;">&bull; Online</span>
+          </div>
+          <button type="button" id="btnAdminLogout" class="btn-logout" title="Keluar / Logout">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path>
+              <polyline points="16 17 21 12 16 7"></polyline>
+              <line x1="21" y1="12" x2="9" y2="12"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <main class="admin-main">
+      <header class="admin-topbar">
+        <div class="topbar-breadcrumb">
+          <span class="crumb-parent">Portal Admin</span>
+          <span class="breadcrumb-sep">&rsaquo;</span>
+          <span class="crumb-parent">Transaksi</span>
+          <span class="breadcrumb-sep">&rsaquo;</span>
+          <span class="breadcrumb-active">Gate Wonokitri</span>
+        </div>
+        <div class="topbar-right-group">
+          <div class="topbar-live-data">
+            <span class="live-dot-green"></span>
+            <span>Petugas Pintu &bull; Gate Wonokitri</span>
+          </div>
+          <div style="width: 32px; height: 32px; border-radius: 50%; background-color: #183d38; color: #ffffff; display: flex; align-items: center; justify-content: center; font-size: 11.5px; font-weight: 700;">
+            PW
+          </div>
+        </div>
+      </header>
+
+      <div class="admin-content">
+        <div class="back-nav-bar">
+          <a href="pesanan.html" class="back-nav-link">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="19" y1="12" x2="5" y2="12"></line>
+              <polyline points="12 19 5 12 12 5"></polyline>
+            </svg>
+            <span>Kembali ke Daftar Pesanan</span>
+          </a>
+          <span class="refund-tag-id">#RF-9821</span>
+        </div>
+
+        <div class="refund-header-card">
+          <div class="refund-header-left">
+            <div class="refund-title-status-row">
+              <h1 class="refund-main-title">Tinjau Pengajuan Refund #RF-9821</h1>
+              <span class="badge-status-waiting" id="mainStatusBadge">
+                <span style="display: inline-block; width: 6px; height: 6px; border-radius: 50%; background-color: #b45309;"></span>
+                <span id="mainStatusText">Menunggu Persetujuan</span>
+              </span>
+            </div>
+            <p class="refund-subtitle-date">Diajukan pada 23 Okt 2024, 14:15 WIB via Portal Wisatawan</p>
+          </div>
+
+          <div class="quota-status-block">
+            <span class="quota-status-label">STATUS KUOTA</span>
+            <span class="quota-status-val">Tersedia Kembali (4 Pax)</span>
+          </div>
+        </div>
+
+        <div class="refund-content-grid">
+          <div>
+            <div class="refund-detail-card">
+              <div class="refund-card-top">
+                <h3 class="refund-card-title">Data Pemohon &amp; Pesanan</h3>
+                <span class="refund-ticket-code">Tiket #MLG-2410-8821</span>
+              </div>
+
+              <div class="applicant-detail-list">
+                <div class="applicant-detail-row">
+                  <span class="applicant-field-label">Pemohon</span>
+                  <div class="applicant-field-val">
+                    <span class="applicant-name-bold">Folk Valley</span>
+                    <span class="applicant-subtext">grimmashake2026@gmail.com &bull; +62 812-3456-7890</span>
+                  </div>
+                </div>
+
+                <div class="applicant-detail-row">
+                  <span class="applicant-field-label">Paket &amp; Jadwal</span>
+                  <div class="applicant-field-val">
+                    <span class="applicant-name-bold">Jeep Bromo Sunrise (4 Pax)</span>
+                    <span class="applicant-subtext">Via Pos Wonokitri &bull; Jadwal: 25 Oktober 2024</span>
+                  </div>
+                </div>
+
+                <div class="applicant-detail-row">
+                  <span class="applicant-field-label">Alasan Pembatalan</span>
+                  <div class="applicant-field-val">
+                    <p class="applicant-quote-text">&ldquo;Perubahan jadwal mendesak dikarenakan tugas kantor dinas luar kota yang tidak dapat didelegasikan.&rdquo;</p>
+                  </div>
+                </div>
+
+                <div class="applicant-detail-row">
+                  <span class="applicant-field-label">Dokumen Pendukung</span>
+                  <div class="applicant-field-val">
+                    <div class="document-attach-box">
+                      <div class="document-attach-left">
+                        <div class="doc-icon-wrap">
+                          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#718e87" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                            <polyline points="14 2 14 8 20 8"></polyline>
+                            <line x1="16" y1="13" x2="8" y2="13"></line>
+                            <line x1="16" y1="17" x2="8" y2="17"></line>
+                            <polyline points="10 9 9 9 8 9"></polyline>
+                          </svg>
+                        </div>
+                        <div class="doc-info-block">
+                          <span class="doc-filename">Surat_Tugas_Kantor.pdf</span>
+                          <span class="doc-filesize">1.2 MB</span>
+                        </div>
+                      </div>
+
+                      <button type="button" class="doc-view-btn" id="btnViewDocument">
+                        <span>Lihat</span>
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                          <polyline points="15 3 21 3 21 9"></polyline>
+                          <line x1="10" y1="14" x2="21" y2="3"></line>
+                        </svg>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="verify-notes-card">
+              <div class="card-section-header">
+                <h3 class="refund-card-title">Catatan Verifikasi</h3>
+                <span class="char-counter-text" id="verifyNoteCounter">0 / 300</span>
+              </div>
+              <textarea id="verifyNoteInput" class="input-field" rows="4" maxlength="300" placeholder="Tuliskan catatan verifikasi atau alasan bila pengajuan ditolak..." style="resize: vertical;"></textarea>
+            </div>
+          </div>
+
+          <div>
+            <div class="calc-card">
+              <div class="card-section-header">
+                <h3 class="refund-card-title">Kalkulasi Pengembalian</h3>
+                <span class="calc-policy-pill">Kebijakan H-2</span>
+              </div>
+
+              <div class="calc-lines-list">
+                <div class="calc-line-item">
+                  <span>Total Pembayaran Awal</span>
+                  <span class="font-mono" style="font-weight: 600; color: #183d38;">Rp 450.000</span>
+                </div>
+                <div class="calc-line-item">
+                  <span>Biaya Administrasi (10%)</span>
+                  <span class="font-mono" style="color: #718e87;">- Rp 45.000</span>
+                </div>
+              </div>
+
+              <div class="calc-net-total-row">
+                <div class="net-total-label-block">
+                  <strong class="net-total-title">Nominal Bersih Refund</strong>
+                  <span class="net-total-sub">Transfer otomatis via gateway</span>
+                </div>
+                <strong class="net-total-amount">Rp 405.000</strong>
+              </div>
+
+              <div>
+                <span class="target-bank-header">REKENING TUJUAN</span>
+                <div class="target-bank-box">
+                  <div class="target-bank-left">
+                    <div class="bank-code-badge">BCA</div>
+                    <div class="bank-meta-block">
+                      <span class="bank-account-num" id="bankAccountNum">8271928371</span>
+                      <span class="bank-holder-name">Danang Pratama</span>
+                    </div>
+                  </div>
+
+                  <button type="button" class="btn-copy-account" id="btnCopyAccount" title="Salin nomor rekening">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="decision-card">
+              <h3 class="refund-card-title">Keputusan Pengajuan</h3>
+              <div class="decision-buttons-stack">
+                <button type="button" class="btn-approve-transfer" id="btnApproveRefund">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  <span>Setujui &amp; Transfer</span>
+                </button>
+
+                <button type="button" class="btn-reject-refund" id="btnRejectRefund">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                  </svg>
+                  <span>Tolak Pengajuan</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <div id="modalDocPreview" class="modal-admin-backdrop modal-backdrop">
+    <div class="modal-admin-card modal-card" style="max-width: 600px;">
+      <div class="modal-card-header modal-header">
+        <div>
+          <h3 class="modal-title">Dokumen Pendukung Pembatalan</h3>
+          <p class="modal-subtitle">Surat_Tugas_Kantor.pdf (1.2 MB)</p>
+        </div>
+        <button type="button" class="btn-close-modal" id="btnCloseDocPreview">&times;</button>
+      </div>
+
+      <div class="modal-body-scroll" style="background-color: #f8faf9; padding: 24px; border-radius: 8px; text-align: center;">
+        <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#0c514a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom: 12px;">
+          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+          <polyline points="14 2 14 8 20 8"></polyline>
+          <line x1="16" y1="13" x2="8" y2="13"></line>
+          <line x1="16" y1="17" x2="8" y2="17"></line>
+          <polyline points="10 9 9 9 8 9"></polyline>
+        </svg>
+        <h4 style="font-size: 15px; font-weight: 700; color: #183d38; margin-bottom: 6px;">Surat Tugas Kedinasan Luar Kota</h4>
+        <p style="font-size: 13px; color: #718e87; line-height: 1.5; max-width: 440px; margin: 0 auto 16px;">
+          Dokumen resmi nomor ST-8821/PLK/X/2024 yang menerangkan penugasan darurat ke luar daerah pada 25-27 Oktober 2024.
+        </p>
+        <span class="badge-valid-pill" style="font-size: 12px; padding: 6px 14px;">
+          <span class="dot-indicator dot-green"></span>
+          <span>Dokumen Terverifikasi Sah</span>
+        </span>
+      </div>
+
+      <div class="modal-footer-actions">
+        <button type="button" class="btn-cancel-modal" id="btnCloseDocBtn">Tutup</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

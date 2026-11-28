@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Portal - DESTINASI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="admin-layout">
+    <aside class="admin-sidebar">
+      <div>
+        <a href="index.html" class="sidebar-brand">
+          <img src="assets/logo.png" alt="Logo DESTINASI" class="brand-badge-logo">
+          <div class="brand-text-block">
+            <span class="brand-title" style="letter-spacing: 0.8px;">DESTINASI</span>
+            <span class="brand-subtext" style="font-size: 11px; color: #718e87; display: block; font-weight: 500;">Admin Portal</span>
+          </div>
+        </a>
+
+        <nav class="sidebar-nav">
+          <button type="button" class="nav-item active" data-tab="dashboard">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="7" height="7"></rect>
+              <rect x="14" y="3" width="7" height="7"></rect>
+              <rect x="14" y="14" width="7" height="7"></rect>
+              <rect x="3" y="14" width="7" height="7"></rect>
+            </svg>
+            <span>Dashboard</span>
+          </button>
+
+          <a href="destinasi.html" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m8 3 4 8 5-5 5 15H2L8 3z"></path>
+            </svg>
+            <span>Destinasi</span>
+          </a>
+
+          <button type="button" class="nav-item" data-tab="pesanan">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="6" width="18" height="12" rx="2"></rect>
+              <line x1="8" y1="12" x2="16" y2="12"></line>
+            </svg>
+            <span>Kuota &amp; Tiket</span>
+          </button>
+
+          <a href="pesanan.html" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="16" y1="13" x2="8" y2="13"></line>
+              <line x1="16" y1="17" x2="8" y2="17"></line>
+            </svg>
+            <span>Transaksi</span>
+          </a>
+
+          <a href="verifikasi.html" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 7V5a2 2 0 0 1 2-2h2"></path>
+              <path d="M17 3h2a2 2 0 0 1 2 2v2"></path>
+              <path d="M21 17v2a2 2 0 0 1-2 2h-2"></path>
+              <path d="M7 21H5a2 2 0 0 1-2-2v-2"></path>
+              <line x1="7" y1="12" x2="17" y2="12"></line>
+            </svg>
+            <span>Verifikasi Tiket</span>
+          </a>
+
+          <a href="ulasan.html" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+              <polygon points="12 7 13.5 10 17 10.5 14.5 13 15 16.5 12 15 9 16.5 9.5 13 7 10.5 10.5 10 12 7" fill="currentColor"></polygon>
+            </svg>
+            <span>Ulasan &amp; Rating</span>
+          </a>
+
+          <a href="wisatawan.html" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+              <circle cx="9" cy="7" r="4"></circle>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+            </svg>
+            <span>Wisatawan</span>
+          </a>
+
+          <a href="laporan.html" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="20" x2="18" y2="10"></line>
+              <line x1="12" y1="20" x2="12" y2="4"></line>
+              <line x1="6" y1="20" x2="6" y2="14"></line>
+            </svg>
+            <span>Laporan</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="sidebar-footer">
+        <div class="sidebar-user-profile">
+          <div class="avatar-circle-sm" style="background-color: #d8ece5; color: #0c514a;">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+          </div>
+          <div class="user-meta-info">
+            <span class="user-name-truncated">Admin</span>
+            <span class="user-email-text">Gate Wonokitri</span>
+          </div>
+          <button type="button" id="btnAdminLogout" class="btn-logout" title="Keluar / Logout">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path>
+              <polyline points="16 17 21 12 16 7"></polyline>
+              <line x1="21" y1="12" x2="9" y2="12"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <main class="admin-main">
+      <header class="admin-topbar">
+        <div class="topbar-breadcrumb">
+          <span>Portal Admin</span>
+          <span class="breadcrumb-sep">/</span>
+          <span class="breadcrumb-active" id="adminViewTitle">Dashboard</span>
+        </div>
+        <div class="topbar-right-group">
+          <span class="topbar-date-display">Kamis, 24 Okt 2024</span>
+          <div class="topbar-divider-vertical"></div>
+          <button type="button" class="btn-notification-bell" title="Notifikasi">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
+              <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+            </svg>
+          </button>
+          <div class="avatar-pill-op">OP</div>
+        </div>
+      </header>
+
+      <div class="admin-content">
+        <section id="tabDashboard" class="tab-view active">
+          <div class="kpi-grid">
+            <div class="kpi-item">
+              <span class="kpi-label">Pendapatan Hari Ini</span>
+              <span class="kpi-value">Rp 48.650.000</span>
+            </div>
+            <div class="kpi-item">
+              <span class="kpi-label">Tiket Terjual</span>
+              <span class="kpi-value">842</span>
+            </div>
+            <div class="kpi-item">
+              <span class="kpi-label">Pengunjung Aktif</span>
+              <span class="kpi-value">610</span>
+            </div>
+            <div class="kpi-item">
+              <span class="kpi-label">Pengajuan Refund</span>
+              <span class="kpi-value">3</span>
+            </div>
+          </div>
+
+          <div class="section-header-row">
+            <h3 class="section-heading">Transaksi Terbaru</h3>
+            <span class="section-subheading">Menampilkan 5 transaksi terakhir</span>
+          </div>
+
+          <div class="data-table-container">
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>ID</th>
+                  <th>Wisatawan</th>
+                  <th>Destinasi</th>
+                  <th>Jumlah Pax</th>
+                  <th>Total</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="id-cell">#MLG-89241</td>
+                  <td class="tourist-name">Arya Satria</td>
+                  <td class="dest-cell">Gunung Bromo</td>
+                  <td class="pax-cell">4</td>
+                  <td class="total-cell">Rp 140.000</td>
+                  <td class="status-lunas">Lunas</td>
+                </tr>
+                <tr>
+                  <td class="id-cell">#MLG-89240</td>
+                  <td class="tourist-name">Dewi Lestari</td>
+                  <td class="dest-cell">Air Terjun Coban Rondo</td>
+                  <td class="pax-cell">2</td>
+                  <td class="total-cell">Rp 240.000</td>
+                  <td class="status-lunas">Lunas</td>
+                </tr>
+                <tr>
+                  <td class="id-cell">#MLG-89239</td>
+                  <td class="tourist-name">Bambang S.</td>
+                  <td class="dest-cell">Wisata Budaya</td>
+                  <td class="pax-cell">5</td>
+                  <td class="total-cell">Rp 750.000</td>
+                  <td class="status-pending">Menunggu Verifikasi</td>
+                </tr>
+                <tr>
+                  <td class="id-cell">#MLG-89238</td>
+                  <td class="tourist-name">Nabila Putri</td>
+                  <td class="dest-cell">Coban Rondo &amp; Labirin</td>
+                  <td class="pax-cell">3</td>
+                  <td class="total-cell">Rp 105.000</td>
+                  <td class="status-lunas">Lunas</td>
+                </tr>
+                <tr>
+                  <td class="id-cell">#MLG-89237</td>
+                  <td class="tourist-name">Hendra Kusuma</td>
+                  <td class="dest-cell">Batu Secret Zoo (JTP 2)</td>
+                  <td class="pax-cell">4</td>
+                  <td class="total-cell">Rp 560.000</td>
+                  <td class="status-lunas">Lunas</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="tabPesanan" class="tab-view">
+          <div class="section-header-row">
+            <h3 class="section-heading">Daftar Seluruh Pesanan Tiket</h3>
+            <span class="section-subheading">Sinkronisasi langsung dengan reservasi pengunjung</span>
+          </div>
+
+          <div class="data-table-container">
+            <table class="admin-table" id="allOrdersTable">
+              <thead>
+                <tr>
+                  <th>Kode Booking</th>
+                  <th>Nama Pemesan</th>
+                  <th>Destinasi</th>
+                  <th>Jumlah Tiket</th>
+                  <th>Total Biaya</th>
+                  <th>Status Tiket</th>
+                </tr>
+              </thead>
+              <tbody id="allOrdersTableBody">
+                <tr><td class="id-cell">#MLG-89241</td><td class="tourist-name">Arya Satria</td><td>Jeep Bromo Sunrise (Penanjakan)</td><td>4 Tiket</td><td class="total-cell">Rp 1.450.000</td><td><span class="badge-tag badge-lunas">Lunas</span></td></tr>
+                <tr><td class="id-cell">#MLG-89240</td><td class="tourist-name">Dewi Lestari</td><td>Museum Angkut Batu</td><td>2 Tiket</td><td class="total-cell">Rp 240.000</td><td><span class="badge-tag badge-lunas">Lunas</span></td></tr>
+                <tr><td class="id-cell">#MLG-89239</td><td class="tourist-name">Bambang S.</td><td>Jatim Park 3 (Dino Park)</td><td>5 Tiket</td><td class="total-cell">Rp 750.000</td><td><span class="badge-tag badge-pending">Menunggu Verifikasi</span></td></tr>
+                <tr><td class="id-cell">#MLG-89238</td><td class="tourist-name">Nabila Putri</td><td>Coban Rondo &amp; Labirin</td><td>3 Tiket</td><td class="total-cell">Rp 105.000</td><td><span class="badge-tag badge-lunas">Lunas</span></td></tr>
+                <tr><td class="id-cell">#MLG-89237</td><td class="tourist-name">Hendra Kusuma</td><td>Batu Secret Zoo (JTP 2)</td><td>4 Tiket</td><td class="total-cell">Rp 560.000</td><td><span class="badge-tag badge-lunas">Lunas</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="tabRefund" class="tab-view">
+          <div class="section-header-row">
+            <h3 class="section-heading">Pengajuan Pengembalian Dana (Refund)</h3>
+            <span class="section-subheading">3 pengajuan menunggu persetujuan admin</span>
+          </div>
+
+          <div class="data-table-container">
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>ID Pesanan</th>
+                  <th>Email Pengaju</th>
+                  <th>Alasan Refund</th>
+                  <th>Status</th>
+                  <th>Aksi</th>
+                </tr>
+              </thead>
+              <tbody id="adminRefundTableBody">
+                <tr>
+                  <td class="id-cell">DST-2026-00123</td>
+                  <td>bambang@email.com</td>
+                  <td>Jadwal perjalanan keluarga mendadak diundur karena cuaca</td>
+                  <td><span class="badge-tag badge-pending">Menunggu Persetujuan</span></td>
+                  <td>
+                    <button type="button" class="btn-action-approve" style="background:#0c514a; color:#fff; border:none; padding:6px 14px; border-radius:8px; font-weight:700; cursor:pointer; font-size:12px; margin-right:6px;">Setujui</button>
+                    <button type="button" class="btn-action-reject" style="background:#eef2f0; color:#557570; border:none; padding:6px 14px; border-radius:8px; font-weight:600; cursor:pointer; font-size:12px;">Tolak</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="id-cell">DST-2026-00118</td>
+                  <td>dewi.lestari@email.com</td>
+                  <td>Salah memilih tanggal kunjungan saat proses reservasi</td>
+                  <td><span class="badge-tag badge-pending">Menunggu Persetujuan</span></td>
+                  <td>
+                    <button type="button" class="btn-action-approve" style="background:#0c514a; color:#fff; border:none; padding:6px 14px; border-radius:8px; font-weight:700; cursor:pointer; font-size:12px; margin-right:6px;">Setujui</button>
+                    <button type="button" class="btn-action-reject" style="background:#eef2f0; color:#557570; border:none; padding:6px 14px; border-radius:8px; font-weight:600; cursor:pointer; font-size:12px;">Tolak</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="id-cell">DST-2026-00104</td>
+                  <td>hendra.k@email.com</td>
+                  <td>Kendaraan rombongan mengalami kendala teknis</td>
+                  <td><span class="badge-tag badge-pending">Menunggu Persetujuan</span></td>
+                  <td>
+                    <button type="button" class="btn-action-approve" style="background:#0c514a; color:#fff; border:none; padding:6px 14px; border-radius:8px; font-weight:700; cursor:pointer; font-size:12px; margin-right:6px;">Setujui</button>
+                    <button type="button" class="btn-action-reject" style="background:#eef2f0; color:#557570; border:none; padding:6px 14px; border-radius:8px; font-weight:600; cursor:pointer; font-size:12px;">Tolak</button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="tabScan" class="tab-view">
+          <div class="section-header-row">
+            <h3 class="section-heading">Validasi &amp; Pindai Tiket Masuk</h3>
+            <span class="section-subheading">Pindai kode QR fisik / digital pengunjung di gerbang masuk</span>
+          </div>
+
+          <div class="scan-box-card">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#0c514a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom: 14px;">
+              <path d="M3 7V5a2 2 0 0 1 2-2h2"></path>
+              <path d="M17 3h2a2 2 0 0 1 2 2v2"></path>
+              <path d="M21 17v2a2 2 0 0 1-2 2h-2"></path>
+              <path d="M7 21H5a2 2 0 0 1-2-2v-2"></path>
+              <rect x="7" y="7" width="10" height="10" rx="1"></rect>
+            </svg>
+            <h4 style="font-size: 17px; font-weight: 700; color: #183d38; margin-bottom: 6px;">Input Kode Booking / Scan QR</h4>
+            <p style="font-size: 13.5px; color: #557570; margin-bottom: 20px;">Masukkan ID booking (contoh: #MLG-89241 atau DST-2026-78901)</p>
+            <form id="ticketScanForm" style="display: flex; gap: 10px; max-width: 400px; margin: 0 auto;">
+              <input type="text" id="scanTicketInput" class="input-field" placeholder="#MLG-89241" required style="font-family: monospace;">
+              <button type="submit" class="btn-admin-login" style="margin-top: 0; width: auto; padding: 0 20px; white-space: nowrap;">Periksa</button>
+            </form>
+            <div id="scanResultArea" style="margin-top: 20px; display: none;"></div>
+          </div>
+        </section>
+
+        <section id="tabPengguna" class="tab-view">
+          <div class="section-header-row">
+            <h3 class="section-heading">Manajemen Pengguna Terdaftar</h3>
+            <span class="section-subheading">Data akun wisatawan dan administrator portal</span>
+          </div>
+
+          <div class="data-table-container">
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>Nama Pengguna</th>
+                  <th>Email</th>
+                  <th>Peran</th>
+                  <th>Status Akun</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Admin Operasional</strong></td>
+                  <td>daffyputra87@gmail.com</td>
+                  <td><span class="badge-tag" style="background:#e8f3ef; color:#0c514a;">Super Admin</span></td>
+                  <td><span class="badge-tag badge-lunas">Aktif</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Arya Satria</strong></td>
+                  <td>arya.satria@email.com</td>
+                  <td>Wisatawan</td>
+                  <td><span class="badge-tag badge-lunas">Aktif</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Dewi Lestari</strong></td>
+                  <td>dewi.lestari@email.com</td>
+                  <td>Wisatawan</td>
+                  <td><span class="badge-tag badge-lunas">Aktif</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="tabLaporan" class="tab-view">
+          <div class="section-header-row">
+            <h3 class="section-heading">Laporan Finansial &amp; Operasional</h3>
+            <span class="section-subheading">Analisis pendapatan tiket dan statistik pengunjung bulanan</span>
+          </div>
+
+          <div class="dest-table-card" style="padding: 24px;">
+            <p style="font-size: 14px; color: #557570; line-height: 1.6;">Laporan berkala dihasilkan otomatis setiap pergantian shift operasional dan akhir bulan kalender.</p>
+            <div style="margin-top: 16px; display: flex; gap: 12px; flex-wrap: wrap;">
+              <button type="button" class="btn-primary-action">Unduh Rekap Bulanan (PDF)</button>
+              <button type="button" class="btn-cancel-modal">Ekspor Spreadsheet (CSV)</button>
+            </div>
+          </div>
+        </section>
+
+        <section id="tabUlasan" class="tab-view">
+          <div class="section-header-row">
+            <h3 class="section-heading">Ulasan &amp; Rating Wisatawan</h3>
+            <span class="section-subheading">Umpan balik pengalaman pengunjung destinasi Malang</span>
+          </div>
+
+          <div class="data-table-container">
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>Pengunjung</th>
+                  <th>Destinasi</th>
+                  <th>Rating</th>
+                  <th>Komentar</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Arya Satria</strong></td>
+                  <td>Taman Nasional Bromo</td>
+                  <td><span style="color:#eab308; font-weight:700;">★ 5.0</span></td>
+                  <td>Pemandangan sunrise penanjakan luar biasa indah, reservasi via DESTINASI sangat praktis!</td>
+                </tr>
+                <tr>
+                  <td><strong>Dewi Lestari</strong></td>
+                  <td>Museum Angkut Kota Batu</td>
+                  <td><span style="color:#eab308; font-weight:700;">★ 4.8</span></td>
+                  <td>Koleksinya sangat lengkap dan edukatif untuk anak-anak sekolah.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

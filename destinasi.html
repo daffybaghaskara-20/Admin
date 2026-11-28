@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Destinasi Wisata - Admin Portal DESTINASI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="admin-layout">
+    <aside class="admin-sidebar">
+      <div>
+        <a href="index.html" class="sidebar-brand">
+          <img src="assets/logo.png" alt="Logo DESTINASI" class="brand-badge-logo">
+          <div class="brand-text-block">
+            <span class="brand-title" style="letter-spacing: 0.8px;">DESTINASI</span>
+            <span class="brand-subtext" style="font-size: 11px; color: #718e87; display: block; font-weight: 500;">Admin Portal</span>
+          </div>
+        </a>
+
+        <nav class="sidebar-nav">
+          <a href="index.html" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="7" height="7"></rect>
+              <rect x="14" y="3" width="7" height="7"></rect>
+              <rect x="14" y="14" width="7" height="7"></rect>
+              <rect x="3" y="14" width="7" height="7"></rect>
+            </svg>
+            <span>Dashboard</span>
+          </a>
+
+          <a href="destinasi.html" class="nav-item active">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m8 3 4 8 5-5 5 15H2L8 3z"></path>
+            </svg>
+            <span>Destinasi</span>
+          </a>
+
+          <a href="index.html#pesanan" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="6" width="18" height="12" rx="2"></rect>
+              <line x1="8" y1="12" x2="16" y2="12"></line>
+            </svg>
+            <span>Kuota &amp; Tiket</span>
+          </a>
+
+          <a href="pesanan.html" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="16" y1="13" x2="8" y2="13"></line>
+              <line x1="16" y1="17" x2="8" y2="17"></line>
+            </svg>
+            <span>Transaksi</span>
+          </a>
+
+          <a href="verifikasi.html" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 7V5a2 2 0 0 1 2-2h2"></path>
+              <path d="M17 3h2a2 2 0 0 1 2 2v2"></path>
+              <path d="M21 17v2a2 2 0 0 1-2 2h-2"></path>
+              <path d="M7 21H5a2 2 0 0 1-2-2v-2"></path>
+              <line x1="7" y1="12" x2="17" y2="12"></line>
+            </svg>
+            <span>Verifikasi Tiket</span>
+          </a>
+
+          <a href="ulasan.html" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+              <polygon points="12 7 13.5 10 17 10.5 14.5 13 15 16.5 12 15 9 16.5 9.5 13 7 10.5 10.5 10 12 7" fill="currentColor"></polygon>
+            </svg>
+            <span>Ulasan &amp; Rating</span>
+          </a>
+
+          <a href="wisatawan.html" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+              <circle cx="9" cy="7" r="4"></circle>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+            </svg>
+            <span>Wisatawan</span>
+          </a>
+
+          <a href="laporan.html" class="nav-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="20" x2="18" y2="10"></line>
+              <line x1="12" y1="20" x2="12" y2="4"></line>
+              <line x1="6" y1="20" x2="6" y2="14"></line>
+            </svg>
+            <span>Laporan</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="sidebar-footer">
+        <div class="sidebar-user-profile">
+          <div class="avatar-circle-sm" style="background-color: #d8ece5; color: #0c514a;">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+          </div>
+          <div class="user-meta-info">
+            <span class="user-name-truncated">Admin</span>
+            <span class="user-email-text">Gate Wonokitri</span>
+          </div>
+          <button type="button" id="btnAdminLogout" class="btn-logout" title="Keluar / Logout">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path>
+              <polyline points="16 17 21 12 16 7"></polyline>
+              <line x1="21" y1="12" x2="9" y2="12"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <main class="admin-main">
+      <header class="admin-topbar">
+        <div class="topbar-breadcrumb">
+          <span>Portal Admin</span>
+          <span class="breadcrumb-sep">/</span>
+          <span class="breadcrumb-active">Destinasi Wisata</span>
+        </div>
+        <div class="topbar-right-group">
+          <span class="topbar-date-display" id="adminDateDisplay">Kamis, 24 Okt 2024</span>
+          <div class="topbar-divider-vertical"></div>
+          <button type="button" class="btn-notification-bell" title="Notifikasi">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
+              <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+            </svg>
+          </button>
+          <div class="avatar-pill-op">OP</div>
+        </div>
+      </header>
+
+      <div class="admin-content">
+        <div class="stats-banner-strip">
+          <span class="banner-stat-item">Total Destinasi: <strong>18 Objek</strong></span>
+          <span class="banner-bullet">&bull;</span>
+          <span class="banner-stat-item">Kapasitas Hari Ini: <strong>8.100 Pax</strong></span>
+          <span class="banner-bullet">&bull;</span>
+          <span class="banner-stat-item">Tiket Terisi: <strong class="text-teal">60.6%</strong> <span class="text-muted">(4.915 Pax)</span></span>
+        </div>
+
+        <div class="page-title-action-row">
+          <div class="page-title-texts">
+            <h1 class="page-main-heading">Destinasi Wisata</h1>
+            <p class="page-main-subheading">Kelola informasi objek wisata, tarif masuk, dan ketersediaan kuota harian.</p>
+          </div>
+          <div class="page-actions-group">
+            <div class="search-input-wrap">
+              <svg class="search-icon-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#718e87" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <input type="text" id="destSearchInput" class="search-control-input" placeholder="Cari nama atau lokasi...">
+            </div>
+            <a href="tambah-destinasi.html" id="btnOpenAddDest" class="btn-primary-action" style="text-decoration: none;">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="12" y1="5" x2="12" y2="19"></line>
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+              </svg>
+              <span>Tambah Destinasi</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="dest-table-card">
+          <table class="dest-data-table">
+            <thead>
+              <tr>
+                <th>NAMA DESTINASI</th>
+                <th>LOKASI / KATEGORI</th>
+                <th>TARIF MASUK</th>
+                <th>KUOTA HARIAN</th>
+                <th>STATUS</th>
+                <th>AKSI</th>
+              </tr>
+            </thead>
+            <tbody id="destTableBody">
+              <tr data-name="Taman Nasional Bromo Tengger Semeru" data-location="Poncokusumo, Malang">
+                <td>
+                  <span class="dest-title-bold">Taman Nasional Bromo Tengger Semeru</span>
+                </td>
+                <td>
+                  <div class="dest-loc-text">Poncokusumo, Malang</div>
+                  <div class="dest-cat-text">Wisata Alam</div>
+                </td>
+                <td>
+                  <div><span class="dest-price-dom">Rp 34.000</span> <span class="dest-tag-dom">(Dom)</span></div>
+                  <div class="dest-price-int">Rp 220.000</div>
+                  <div class="dest-cat-text">(Mancanegara)</div>
+                </td>
+                <td>
+                  <div class="dest-quota-number">1.200 pax</div>
+                  <div class="dest-quota-percent">82% terisi</div>
+                </td>
+                <td>
+                  <span class="dest-status-badge open">
+                    <span class="status-dot"></span>
+                    <span>Buka</span>
+                  </span>
+                </td>
+                <td>
+                  <button type="button" class="btn-table-edit">Edit</button>
+                  <button type="button" class="btn-table-deactivate">Nonaktifkan</button>
+                </td>
+              </tr>
+
+              <tr data-name="Jatim Park 3 & Dino Park" data-location="Kota Batu">
+                <td>
+                  <span class="dest-title-bold">Jatim Park 3 &amp; Dino Park</span>
+                </td>
+                <td>
+                  <div class="dest-loc-text">Kota Batu</div>
+                  <div class="dest-cat-text">Wahana Tematik</div>
+                </td>
+                <td>
+                  <div><span class="dest-price-dom">Rp 120.000</span> <span class="dest-tag-dom">(Dom)</span></div>
+                  <div class="dest-price-int">Rp 170.000</div>
+                  <div class="dest-cat-text">(Mancanegara)</div>
+                </td>
+                <td>
+                  <div class="dest-quota-number">3.500 pax</div>
+                  <div class="dest-quota-percent" style="color: #557570;">58% terisi</div>
+                </td>
+                <td>
+                  <span class="dest-status-badge open">
+                    <span class="status-dot"></span>
+                    <span>Buka</span>
+                  </span>
+                </td>
+                <td>
+                  <button type="button" class="btn-table-edit">Edit</button>
+                  <button type="button" class="btn-table-deactivate">Nonaktifkan</button>
+                </td>
+              </tr>
+
+              <tr data-name="Wisata Alam Coban Rondo" data-location="Pujon, Kab. Malang">
+                <td>
+                  <span class="dest-title-bold">Wisata Alam Coban Rondo</span>
+                </td>
+                <td>
+                  <div class="dest-loc-text">Pujon, Kab. Malang</div>
+                  <div class="dest-cat-text">Wisata Alam</div>
+                </td>
+                <td>
+                  <div><span class="dest-price-dom">Rp 35.000</span> <span class="dest-tag-dom">(Dom)</span></div>
+                  <div class="dest-price-int">Rp 50.000</div>
+                  <div class="dest-cat-text">(Mancanegara)</div>
+                </td>
+                <td>
+                  <div class="dest-quota-number">800 pax</div>
+                  <div class="dest-quota-percent" style="color: #557570;">47% terisi</div>
+                </td>
+                <td>
+                  <span class="dest-status-badge open">
+                    <span class="status-dot"></span>
+                    <span>Buka</span>
+                  </span>
+                </td>
+                <td>
+                  <button type="button" class="btn-table-edit">Edit</button>
+                  <button type="button" class="btn-table-deactivate">Nonaktifkan</button>
+                </td>
+              </tr>
+
+              <tr data-name="Museum Angkut Kota Batu" data-location="Jl. Sultan Agung, Batu">
+                <td>
+                  <span class="dest-title-bold">Museum Angkut Kota Batu</span>
+                </td>
+                <td>
+                  <div class="dest-loc-text">Jl. Sultan Agung, Batu</div>
+                  <div class="dest-cat-text">Edukasi &amp; Budaya</div>
+                </td>
+                <td>
+                  <div><span class="dest-price-dom">Rp 100.000</span> <span class="dest-tag-dom">(Dom)</span></div>
+                  <div class="dest-price-int">Rp 120.000</div>
+                  <div class="dest-cat-text">(Mancanegara)</div>
+                </td>
+                <td>
+                  <div class="dest-quota-number">2.000 pax</div>
+                  <div class="dest-quota-percent" style="color: #557570;">55% terisi</div>
+                </td>
+                <td>
+                  <span class="dest-status-badge open">
+                    <span class="status-dot"></span>
+                    <span>Buka</span>
+                  </span>
+                </td>
+                <td>
+                  <button type="button" class="btn-table-edit">Edit</button>
+                  <button type="button" class="btn-table-deactivate">Nonaktifkan</button>
+                </td>
+              </tr>
+
+              <tr data-name="Kusuma Agrowisata Petik Apel" data-location="Ngaglik, Batu">
+                <td>
+                  <span class="dest-title-bold">Kusuma Agrowisata Petik Apel</span>
+                </td>
+                <td>
+                  <div class="dest-loc-text">Ngaglik, Batu</div>
+                  <div class="dest-cat-text">Agrowisata</div>
+                </td>
+                <td>
+                  <div><span class="dest-price-dom">Rp 25.000</span> <span class="dest-tag-dom">(Dom)</span></div>
+                  <div class="dest-price-int">Rp 45.000</div>
+                  <div class="dest-cat-text">(Mancanegara)</div>
+                </td>
+                <td>
+                  <div class="dest-quota-number">600 pax</div>
+                  <div class="dest-quota-percent" style="color: #557570;">70% terisi</div>
+                </td>
+                <td>
+                  <span class="dest-status-badge open">
+                    <span class="status-dot"></span>
+                    <span>Buka</span>
+                  </span>
+                </td>
+                <td>
+                  <button type="button" class="btn-table-edit">Edit</button>
+                  <button type="button" class="btn-table-deactivate">Nonaktifkan</button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="table-pagination-footer">
+            <span class="pagination-info-text"><span id="destCountDisplay">5</span> dari 18 destinasi</span>
+            <div class="pagination-controls">
+              <button type="button" class="btn-page-nav" disabled>Sebelumnya</button>
+              <span class="page-current-indicator">Halaman 1</span>
+              <button type="button" class="btn-page-nav">Selanjutnya</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <div id="addDestModal" class="modal-admin-backdrop">
+    <div class="modal-admin-card">
+      <div class="modal-card-header">
+        <h3 class="modal-card-title">Tambah Destinasi Baru</h3>
+        <button type="button" class="btn-close-modal" id="btnCloseAddDest">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+      <form id="addDestForm" class="modal-form-grid">
+        <div class="input-group">
+          <label for="newDestName">Nama Destinasi</label>
+          <input type="text" id="newDestName" class="input-field" placeholder="Contoh: Air Terjun Madakaripura" required>
+        </div>
+        <div class="form-row-two">
+          <div class="input-group">
+            <label for="newDestLocation">Lokasi</label>
+            <input type="text" id="newDestLocation" class="input-field" placeholder="Contoh: Sukapura, Probolinggo" required>
+          </div>
+          <div class="input-group">
+            <label for="newDestCategory">Kategori</label>
+            <input type="text" id="newDestCategory" class="input-field" placeholder="Contoh: Wisata Alam" required>
+          </div>
+        </div>
+        <div class="form-row-two">
+          <div class="input-group">
+            <label for="newDestPriceDom">Tarif Domestik (Rp)</label>
+            <input type="text" id="newDestPriceDom" class="input-field" placeholder="Contoh: Rp 35.000" required>
+          </div>
+          <div class="input-group">
+            <label for="newDestPriceInt">Tarif Mancanegara (Rp)</label>
+            <input type="text" id="newDestPriceInt" class="input-field" placeholder="Contoh: Rp 150.000" required>
+          </div>
+        </div>
+        <div class="form-row-two">
+          <div class="input-group">
+            <label for="newDestQuota">Kuota Harian (Pax)</label>
+            <input type="text" id="newDestQuota" class="input-field" placeholder="Contoh: 1.000 pax" required>
+          </div>
+          <div class="input-group">
+            <label for="newDestStatus">Status Operasional</label>
+            <select id="newDestStatus" class="input-field" style="background:#fff;">
+              <option value="Buka">Buka</option>
+              <option value="Tutup">Tutup</option>
+            </select>
+          </div>
+        </div>
+        <div class="modal-actions-bar">
+          <button type="button" class="btn-cancel-modal" id="btnCancelAddDest">Batal</button>
+          <button type="submit" class="btn-primary-action" style="height: 40px;">Simpan Destinasi</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div id="editDestModal" class="modal-admin-backdrop">
+    <div class="modal-admin-card">
+      <div class="modal-card-header">
+        <h3 class="modal-card-title">Edit Data Destinasi</h3>
+        <button type="button" class="btn-close-modal" id="btnCloseEditDest">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+      <form id="editDestForm" class="modal-form-grid">
+        <div class="input-group">
+          <label for="editDestName">Nama Destinasi</label>
+          <input type="text" id="editDestName" class="input-field" required>
+        </div>
+        <div class="form-row-two">
+          <div class="input-group">
+            <label for="editDestLocation">Lokasi</label>
+            <input type="text" id="editDestLocation" class="input-field" required>
+          </div>
+          <div class="input-group">
+            <label for="editDestCategory">Kategori</label>
+            <input type="text" id="editDestCategory" class="input-field" required>
+          </div>
+        </div>
+        <div class="form-row-two">
+          <div class="input-group">
+            <label for="editDestPriceDom">Tarif Domestik (Rp)</label>
+            <input type="text" id="editDestPriceDom" class="input-field" required>
+          </div>
+          <div class="input-group">
+            <label for="editDestPriceInt">Tarif Mancanegara (Rp)</label>
+            <input type="text" id="editDestPriceInt" class="input-field" required>
+          </div>
+        </div>
+        <div class="form-row-two">
+          <div class="input-group">
+            <label for="editDestQuota">Kuota Harian (Pax)</label>
+            <input type="text" id="editDestQuota" class="input-field" required>
+          </div>
+          <div class="input-group">
+            <label for="editDestStatus">Status Operasional</label>
+            <select id="editDestStatus" class="input-field" style="background:#fff;">
+              <option value="Buka">Buka</option>
+              <option value="Tutup">Tutup</option>
+            </select>
+          </div>
+        </div>
+        <div class="modal-actions-bar">
+          <button type="button" class="btn-cancel-modal" id="btnCancelEditDest">Batal</button>
+          <button type="submit" class="btn-primary-action" style="height: 40px;">Perbarui Data</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
